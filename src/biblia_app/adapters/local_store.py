@@ -141,3 +141,17 @@ class LocalProgressStore:
             )
         self.save(state)
         return state
+
+    def reset_plan(
+        self,
+        state: LocalUserState,
+        *,
+        keep_reflections: bool = True,
+    ) -> LocalUserState:
+        plan_key = state.chosen_plan.value
+        state.completed_days[plan_key] = {}
+        state.plan_start_date = today_in_timezone(state.timezone)
+        if not keep_reflections:
+            state.reflections[plan_key] = {}
+        self.save(state)
+        return state

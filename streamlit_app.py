@@ -349,6 +349,19 @@ def _render_plan_tab(
             st.session_state["selected_day"] = picked
             st.toast(f"Dia {picked} carregado! Clique na aba '📖 Leitura de Hoje'.")
 
+    st.divider()
+    with st.expander("🔄 Reiniciar ciclo deste plano"):
+        st.caption(
+            "Zera os dias concluídos apenas do plano atual e define hoje como Dia 1. "
+            "Seus versículos favoritos são sempre preservados."
+        )
+        keep_notes = st.checkbox("Manter minhas reflexões salvas neste plano", value=True)
+        confirm_reset = st.checkbox("Confirmo que desejo zerar os dias marcados deste plano")
+        if st.button("🗑️ Reiniciar do Dia 1", disabled=not confirm_reset):
+            store.reset_plan(state, keep_reflections=keep_notes)
+            st.session_state["selected_day"] = 1
+            st.toast("Plano reiniciado para o Dia 1!")
+            st.rerun()
 
 def _render_diary_tab(state: LocalUserState) -> None:
     st.download_button(
@@ -388,32 +401,68 @@ def _render_diary_tab(state: LocalUserState) -> None:
 
 
 def _render_search_tab(store: LocalProgressStore, state: LocalUserState) -> None:
-    s_col1, s_col2 = st.columns([3, 1])
+    s_col1, s_col2, s_col3 = st.columns([3, 1, 1])
     query = s_col1.text_input(
         "Buscar palavra ou frase na Bíblia (BLIVRE)",
-        placeholder="Ex: pastor",
+        placeholder="Ex: Jesus",
     )
     testament_opt = s_col2.selectbox("Escopo", options=["Todos", "AT", "NT"])
+    per_page_opt = s_col3.selectbox("Por página", options=["25", "50", "100", "Todas"], index=1)
+
     if not query.strip():
         st.caption("Digite uma ou mais palavras para pesquisar instantaneamente em toda a Bíblia.")
         return
 
+    search_key = (query.strip(), testament_opt, per_page_opt)
+    if st.session_state.get("last_search_key") != search_key:
+        st.session_state["last_search_key"] = search_key
+        st.session_state["search_page"] = 1
+
+    repo = get_bible_repo()
     testament = None if testament_opt == "Todos" else testament_opt
-    results = get_bible_repo().search_verses(query, testament=testament, limit=30)
-    if not results:
+    total = repo.count_search_verses(query, testament=testament)
+    if total == 0:
         st.info("Nenhum versículo encontrado para essa busca.")
         return
 
-    st.caption(f"Mostrando {len(results)} resultado(s):")
+    if per_page_opt == "Todas":
+        if total > 300:
+            st.warning(f"Exibindo todas as {total} ocorrências (pode levar alguns segundos).")
+        results = repo.search_verses(query, testament=testament, limit=None, offset=0)
+        offset = 0
+        st.caption(f"Encontradas **{total}** ocorrência(s) — exibindo todas:")
+    else:
+        page_size = int(per_page_opt)
+        total_pages = max(1, (total + page_size - 1) // page_size)
+        page = max(1, min(total_pages, int(st.session_state.get("search_page", 1))))
+        offset = (page - 1) * page_size
+        results = repo.search_verses(query, testament=testament, limit=page_size, offset=offset)
+
+        p1, p2, p3 = st.columns([1, 2, 1])
+        if p1.button("◀ Página anterior", disabled=page <= 1, use_container_width=True):
+            st.session_state["search_page"] = page - 1
+            st.rerun()
+        p2.markdown(
+            f"<div style='text-align:center;padding-top:6px;'>"
+            f"Página <b>{page}</b> de <b>{total_pages}</b> · {total} ocorrência(s)</div>",
+            unsafe_allow_html=True,
+        )
+        if p3.button("Próxima página ▶", disabled=page >= total_pages, use_container_width=True):
+            st.session_state["search_page"] = page + 1
+            st.rerun()
+
+        st.caption(f"Exibindo {offset + 1} a {offset + len(results)} de **{total}** ocorrência(s):")
+
     for idx, verse in enumerate(results):
         ref_label = f"{verse.book_name} {verse.chapter}:{verse.verse}"
         with st.container(border=True):
             r_col1, r_col2 = st.columns([5, 1])
             r_col1.markdown(f"**{ref_label}** — {verse.text}")
-            if r_col2.button("⭐", key=f"search_fav_{idx}_{ref_label}", help="Favoritar versículo"):
+            if r_col2.button(
+                "⭐", key=f"search_fav_{offset + idx}_{ref_label}", help="Favoritar versículo"
+            ):
                 store.toggle_favorite(state, ref_label, verse.text)
                 st.toast(f"{ref_label} atualizado nos favoritos!")
-
 
 def main() -> None:
     st.set_page_config(page_title="Logos 365 · Leitura Bíblica", page_icon="📖", layout="wide")

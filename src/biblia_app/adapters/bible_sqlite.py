@@ -78,17 +78,46 @@ class SQLiteBibleRepository:
             verses.extend(self.get_segment_verses(segment))
         return verses
 
+    @staticmethod
+    def _build_fts_query(query: str) -> str | None:
+        tokens = _FTS_TOKEN_RE.findall(query)
+        if not tokens:
+            return None
+        return " ".join(f'"{tok}"' for tok in tokens)
+
+    def count_search_verses(self, query: str, testament: str | None = None) -> int:
+        fts_query = self._build_fts_query(query)
+        if fts_query is None:
+            return 0
+
+        if testament in ("AT", "NT"):
+            sql = """
+                SELECT COUNT(*)
+                FROM verses_fts f
+                JOIN books b ON b.book_code = f.book_code
+                WHERE verses_fts MATCH ? AND b.testament = ?
+            """
+            params: tuple[str, ...] = (fts_query, testament)
+        else:
+            sql = "SELECT COUNT(*) FROM verses_fts WHERE verses_fts MATCH ?"
+            params = (fts_query,)
+
+        with contextlib.closing(self._connect()) as conn:
+            row = conn.execute(sql, params).fetchone()
+        return int(row[0]) if row is not None else 0
+
     def search_verses(
         self,
         query: str,
         testament: str | None = None,
-        limit: int = 30,
+        limit: int | None = 50,
+        offset: int = 0,
     ) -> list[Verse]:
-        tokens = _FTS_TOKEN_RE.findall(query)
-        if not tokens:
+        fts_query = self._build_fts_query(query)
+        if fts_query is None:
             return []
-        fts_query = " ".join(f'"{tok}"' for tok in tokens)
 
+        limit_val = -1 if limit is None else limit
         if testament in ("AT", "NT"):
             sql = """
                 SELECT f.book_code, f.book_name, f.chapter, f.verse, f.text
@@ -96,9 +125,9 @@ class SQLiteBibleRepository:
                 JOIN books b ON b.book_code = f.book_code
                 WHERE verses_fts MATCH ? AND b.testament = ?
                 ORDER BY b.book_order ASC, f.chapter ASC, f.verse ASC
-                LIMIT ?
+                LIMIT ? OFFSET ?
             """
-            params: tuple[str | int, ...] = (fts_query, testament, limit)
+            params: tuple[str | int, ...] = (fts_query, testament, limit_val, offset)
         else:
             sql = """
                 SELECT f.book_code, f.book_name, f.chapter, f.verse, f.text
@@ -106,9 +135,9 @@ class SQLiteBibleRepository:
                 JOIN books b ON b.book_code = f.book_code
                 WHERE verses_fts MATCH ?
                 ORDER BY b.book_order ASC, f.chapter ASC, f.verse ASC
-                LIMIT ?
+                LIMIT ? OFFSET ?
             """
-            params = (fts_query, limit)
+            params = (fts_query, limit_val, offset)
 
         with contextlib.closing(self._connect()) as conn:
             rows = conn.execute(sql, params).fetchall()
