@@ -2,9 +2,11 @@ from __future__ import annotations
 
 import html
 from pathlib import Path
+from typing import Protocol
 from urllib.parse import quote_plus
 
 import streamlit as st
+from streamlit.errors import StreamlitSecretNotFoundError
 
 from biblia_app.adapters.bible_sqlite import BookInfo, SQLiteBibleRepository
 from biblia_app.adapters.local_store import (
@@ -13,7 +15,14 @@ from biblia_app.adapters.local_store import (
     load_plan_entries,
     today_in_timezone,
 )
-from biblia_app.domain.models import DailyPlanEntry, PlanType, Verse
+from biblia_app.adapters.supabase_store import (
+    AuthSession,
+    CloudUserState,
+    SupabaseProgressStore,
+    sign_in_with_password,
+    sign_up_with_password,
+)
+from biblia_app.domain.models import DailyPlanEntry, DayNumber, PlanType, Verse
 from biblia_app.domain.progress import (
     BIBLE_DIVISIONS,
     calculate_streak,
@@ -41,13 +50,33 @@ TIMEZONE_OPTIONS = (
 )
 
 
+class ProgressStore(Protocol):
+    def load(self) -> LocalUserState: ...
+    def save(self, state: LocalUserState) -> None: ...
+    def mark_day(self, state: LocalUserState, day: DayNumber) -> LocalUserState: ...
+    def unmark_day(self, state: LocalUserState, day: DayNumber) -> LocalUserState: ...
+    def save_reflection(
+        self,
+        state: LocalUserState,
+        day: DayNumber,
+        raw_reference: str,
+        note_text: str,
+    ) -> LocalUserState: ...
+    def toggle_favorite(
+        self, state: LocalUserState, reference_label: str, text: str
+    ) -> LocalUserState: ...
+    def reset_plan(
+        self, state: LocalUserState, *, keep_reflections: bool = True
+    ) -> LocalUserState: ...
+
+
 @st.cache_resource
 def get_bible_repo() -> SQLiteBibleRepository:
     return SQLiteBibleRepository(DB_PATH)
 
 
 @st.cache_resource
-def get_progress_store() -> LocalProgressStore:
+def get_local_store() -> LocalProgressStore:
     return LocalProgressStore(LOCAL_STATE_PATH)
 
 
@@ -60,6 +89,95 @@ def get_plan_map(plan_type: PlanType) -> dict[int, DailyPlanEntry]:
 @st.cache_data
 def get_books() -> list[BookInfo]:
     return get_bible_repo().list_books()
+
+
+def _get_supabase_credentials() -> tuple[str, str] | None:
+    try:
+        url = str(st.secrets.get("SUPABASE_URL", "")).strip()
+        key = str(st.secrets.get("SUPABASE_KEY", "")).strip()
+    except StreamlitSecretNotFoundError:
+        return None
+    if url and key:
+        return (url, key)
+    return None
+
+
+def _render_auth_screen(supabase_url: str, supabase_key: str) -> None:
+    _, center, _ = st.columns([1, 2, 1])
+    with center:
+        st.title("📖 Logos 365")
+        st.caption("Seu plano de leitura bíblica anual, diário espiritual e progresso na nuvem.")
+
+        tab_login, tab_signup = st.tabs(["Entrar", "Criar conta"])
+        with tab_login, st.form("login_form"):
+            email = st.text_input("E-mail", placeholder="voce@exemplo.com")
+            password = st.text_input("Senha", type="password")
+            submitted = st.form_submit_button("Entrar", type="primary", use_container_width=True)
+            if submitted:
+                try:
+                    session = sign_in_with_password(
+                        supabase_url, supabase_key, email.strip(), password
+                    )
+                    st.session_state["auth_session"] = session
+                    st.session_state.pop("user_state", None)
+                    st.rerun()
+                except Exception as exc:
+                    msg = str(exc)
+                    if "Email not confirmed" in msg:
+                        st.warning("Confirme seu e-mail pelo link enviado antes de fazer login.")
+                    else:
+                        st.error("E-mail ou senha inválidos. Tente novamente.")
+
+        with tab_signup, st.form("signup_form"):
+            new_email = st.text_input("Seu e-mail", placeholder="voce@exemplo.com")
+            new_pw = st.text_input("Criar senha (mín. 6 caracteres)", type="password")
+            confirm_pw = st.text_input("Confirmar senha", type="password")
+            created = st.form_submit_button(
+                "Criar conta gratuita", type="primary", use_container_width=True
+            )
+            if created:
+                if len(new_pw) < 6:
+                    st.error("A senha deve ter pelo menos 6 caracteres.")
+                elif new_pw != confirm_pw:
+                    st.error("As senhas não coincidem.")
+                else:
+                    try:
+                        created_session = sign_up_with_password(
+                            supabase_url, supabase_key, new_email.strip(), new_pw
+                        )
+                        if created_session is not None:
+                            st.session_state["auth_session"] = created_session
+                            st.session_state.pop("user_state", None)
+                            st.rerun()
+                        else:
+                            st.success(
+                                "Conta criada! Verifique sua caixa de entrada para confirmar o "
+                                "e-mail e depois entre na aba 'Entrar'."
+                            )
+                    except Exception as exc:
+                        st.error(f"Não foi possível criar a conta: {exc}")
+
+
+def _resolve_store_and_state() -> tuple[ProgressStore, LocalUserState]:
+    creds = _get_supabase_credentials()
+    if creds is None:
+        store: ProgressStore = get_local_store()
+        if "user_state" not in st.session_state:
+            st.session_state["user_state"] = store.load()
+        state: LocalUserState = st.session_state["user_state"]
+        return store, state
+
+    url, key = creds
+    auth_session = st.session_state.get("auth_session")
+    if not isinstance(auth_session, AuthSession):
+        _render_auth_screen(url, key)
+        st.stop()
+
+    store = SupabaseProgressStore(url, key, auth_session)
+    if "user_state" not in st.session_state:
+        st.session_state["user_state"] = store.load()
+    state = st.session_state["user_state"]
+    return store, state
 
 
 def _format_bible_html(verses: list[Verse]) -> str:
@@ -129,8 +247,7 @@ def _render_testament_divisions(
             1 for b in div_books if round(completion.get(b.book_code, 0.0) * 100) >= 100
         )
         in_progress = any(
-            0 < round(completion.get(b.book_code, 0.0) * 100) <
-            100 for b in div_books
+            0 < round(completion.get(b.book_code, 0.0) * 100) < 100 for b in div_books
         )
 
         if done_count == len(div_books):
@@ -168,10 +285,22 @@ def _export_diary_markdown(state: LocalUserState) -> str:
     return "\n".join(lines)
 
 
-def _render_sidebar(store: LocalProgressStore, state: LocalUserState) -> tuple[int, PaperTheme]:
+def _render_sidebar(store: ProgressStore, state: LocalUserState) -> tuple[int, PaperTheme]:
     with st.sidebar:
-        st.header("⚙️ Configurações")
+        if isinstance(state, CloudUserState):
+            st.caption(f"☁️ Conectado: **{state.email}**")
+            c1, c2 = st.columns(2)
+            if c1.button("🔄 Sincronizar", use_container_width=True):
+                st.session_state["user_state"] = store.load()
+                st.toast("Dados atualizados da nuvem!")
+                st.rerun()
+            if c2.button("Sair", use_container_width=True):
+                st.session_state.pop("auth_session", None)
+                st.session_state.pop("user_state", None)
+                st.rerun()
+            st.divider()
 
+        st.header("⚙️ Configurações")
         plan_choice = st.radio(
             "Plano de leitura",
             options=[PlanType.CHRONOLOGICAL, PlanType.SEQUENTIAL],
@@ -182,14 +311,49 @@ def _render_sidebar(store: LocalProgressStore, state: LocalUserState) -> tuple[i
         tz_idx = TIMEZONE_OPTIONS.index(state.timezone) if state.timezone in TIMEZONE_OPTIONS else 0
         tz_choice = st.selectbox("Fuso horário", options=TIMEZONE_OPTIONS, index=tz_idx)
 
-        if (
+        changed = (
             plan_choice != state.chosen_plan
             or start_date != state.plan_start_date
             or tz_choice != state.timezone
-        ):
-            state.chosen_plan = plan_choice
-            state.plan_start_date = start_date
-            state.timezone = tz_choice
+        )
+        state.chosen_plan = plan_choice
+        state.plan_start_date = start_date
+        state.timezone = tz_choice
+
+        if isinstance(state, CloudUserState):
+            st.divider()
+            st.subheader("🔔 Lembretes Diários")
+            notify_email = st.checkbox("Receber por E-mail", value=state.notify_email)
+            notify_tg = st.checkbox("Receber por Telegram", value=state.notify_telegram)
+            tg_raw = (
+                st.text_input(
+                    "Telegram Chat ID",
+                    value=str(state.telegram_chat_id) if state.telegram_chat_id else "",
+                    placeholder="Ex: 123456789",
+                )
+                if notify_tg
+                else (str(state.telegram_chat_id) if state.telegram_chat_id else "")
+            )
+            tg_id: int | None = int(tg_raw.strip()) if tg_raw.strip().isdigit() else None
+            hour = st.selectbox(
+                "Horário (fuso local)",
+                options=list(range(24)),
+                index=state.notification_hour,
+                format_func=lambda h: f"{h:02d}:00",
+            )
+            if (
+                notify_email != state.notify_email
+                or notify_tg != state.notify_telegram
+                or tg_id != state.telegram_chat_id
+                or hour != state.notification_hour
+            ):
+                state.notify_email = notify_email
+                state.notify_telegram = notify_tg
+                state.telegram_chat_id = tg_id
+                state.notification_hour = hour
+                changed = True
+
+        if changed:
             store.save(state)
             st.rerun()
 
@@ -234,7 +398,7 @@ def _render_header(state: LocalUserState, expected_day: int) -> None:
 
 
 def _render_today_tab(
-    store: LocalProgressStore,
+    store: ProgressStore,
     state: LocalUserState,
     plan_map: dict[int, DailyPlanEntry],
     expected_day: int,
@@ -325,7 +489,7 @@ def _render_today_tab(
 
 
 def _render_plan_tab(
-    store: LocalProgressStore,
+    store: ProgressStore,
     state: LocalUserState,
     plan_map: dict[int, DailyPlanEntry],
     expected_day: int,
@@ -365,7 +529,6 @@ def _render_plan_tab(
     with nt_col:
         _render_testament_divisions("NT", "✝️ Novo Testamento", books_by_code, completion)
 
-
     st.subheader("📅 Navegar pelos 365 Dias")
     filter_opt = st.radio(
         "Filtrar",
@@ -404,7 +567,8 @@ def _render_plan_tab(
             st.toast("Plano reiniciado para o Dia 1!")
             st.rerun()
 
-def _render_diary_tab(state: LocalUserState) -> None:
+
+def _render_diary_tab(store: ProgressStore, state: LocalUserState) -> None:
     st.download_button(
         "⬇️ Exportar Diário e Favoritos (.md)",
         data=_export_diary_markdown(state),
@@ -432,16 +596,24 @@ def _render_diary_tab(state: LocalUserState) -> None:
         if not state.favorites:
             st.info("Você ainda não salvou versículos favoritos.")
             return
-        for fav in state.favorites:
+        for idx, fav in enumerate(state.favorites):
             haystack = f"{fav.reference_label} {fav.text}".lower()
             if search_filter and search_filter not in haystack:
                 continue
             with st.container(border=True):
-                st.markdown(f"**{fav.reference_label}** · *{fav.saved_on.strftime('%d/%m/%Y')}*")
-                st.write(fav.text)
+                f_col1, f_col2 = st.columns([6, 1])
+                f_col1.markdown(
+                    f"**{fav.reference_label}** · *{fav.saved_on.strftime('%d/%m/%Y')}*"
+                )
+                f_col1.write(fav.text)
+                if f_col2.button(
+                    "🗑️", key=f"del_fav_{idx}_{fav.reference_label}", help="Remover favorito"
+                ):
+                    store.toggle_favorite(state, fav.reference_label, fav.text)
+                    st.toast("Favorito removido!")
+                    st.rerun()
 
-
-def _render_search_tab(store: LocalProgressStore, state: LocalUserState) -> None:
+def _render_search_tab(store: ProgressStore, state: LocalUserState) -> None:
     s_col1, s_col2, s_col3 = st.columns([3, 1, 1])
     query = s_col1.text_input(
         "Buscar palavra ou frase na Bíblia (BLIVRE)",
@@ -492,7 +664,9 @@ def _render_search_tab(store: LocalProgressStore, state: LocalUserState) -> None
             st.session_state["search_page"] = page + 1
             st.rerun()
 
-        st.caption(f"Exibindo {offset + 1} a {offset + len(results)} de **{total}** ocorrência(s):")
+        st.caption(
+            f"Exibindo {offset + 1} a {offset + len(results)} de **{total}** ocorrência(s):"
+        )
 
     for idx, verse in enumerate(results):
         ref_label = f"{verse.book_name} {verse.chapter}:{verse.verse}"
@@ -505,10 +679,10 @@ def _render_search_tab(store: LocalProgressStore, state: LocalUserState) -> None
                 store.toggle_favorite(state, ref_label, verse.text)
                 st.toast(f"{ref_label} atualizado nos favoritos!")
 
+
 def main() -> None:
     st.set_page_config(page_title="Logos 365 · Leitura Bíblica", page_icon="📖", layout="wide")
-    store = get_progress_store()
-    state = store.load()
+    store, state = _resolve_store_and_state()
 
     font_size, paper_theme = _render_sidebar(store, state)
     st.markdown(build_reader_css(font_size, paper_theme), unsafe_allow_html=True)
@@ -527,7 +701,7 @@ def main() -> None:
     with tab_plan:
         _render_plan_tab(store, state, plan_map, expected_day)
     with tab_diary:
-        _render_diary_tab(state)
+        _render_diary_tab(store, state)
     with tab_search:
         _render_search_tab(store, state)
 
