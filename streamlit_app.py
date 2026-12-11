@@ -15,6 +15,7 @@ from biblia_app.adapters.local_store import (
 )
 from biblia_app.domain.models import DailyPlanEntry, PlanType, Verse
 from biblia_app.domain.progress import (
+    BIBLE_DIVISIONS,
     calculate_streak,
     compute_book_completion,
     compute_expected_day,
@@ -84,24 +85,65 @@ def _format_books_grid_html(
     books: list[BookInfo],
     completion: dict[str, float],
 ) -> str:
-    tiles: list[str] = ['<div class="books-grid">']
+    tiles: list[str] = [
+        '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));'
+        'gap:6px;margin-bottom:0.5rem;">'
+    ]
     for book in books:
         ratio = completion.get(book.book_code, 0.0)
         pct = round(ratio * 100)
         if pct >= 100:
             bg, fg = "#2D6A4F", "#FFFFFF"
+            text = f"✓ {book.book_name}"
         elif pct > 0:
             bg, fg = "#FDE68A", "#3B2F2F"
+            text = f"{book.book_name} ({pct}%)"
         else:
             bg, fg = "#E6E1D6", "#4B5563"
+            text = book.book_name
         tooltip = html.escape(f"{book.book_name}: {pct}% concluído")
-        label = html.escape(book.book_name)
+        label = html.escape(text)
         tiles.append(
             f'<div class="book-tile" title="{tooltip}" '
             f'style="background:{bg};color:{fg};">{label}</div>'
         )
     tiles.append("</div>")
     return "".join(tiles)
+
+
+def _render_testament_divisions(
+    testament: str,
+    heading: str,
+    books_by_code: dict[str, BookInfo],
+    completion: dict[str, float],
+) -> None:
+    t_books = [b for b in books_by_code.values() if b.testament == testament]
+    done_total = sum(1 for b in t_books if round(completion.get(b.book_code, 0.0) * 100) >= 100)
+    st.markdown(f"#### {heading} ({done_total}/{len(t_books)})")
+
+    for div in BIBLE_DIVISIONS:
+        if div.testament != testament:
+            continue
+        div_books = [books_by_code[c] for c in div.book_codes if c in books_by_code]
+        done_count = sum(
+            1 for b in div_books if round(completion.get(b.book_code, 0.0) * 100) >= 100
+        )
+        in_progress = any(
+            0 < round(completion.get(b.book_code, 0.0) * 100) <
+            100 for b in div_books
+        )
+
+        if done_count == len(div_books):
+            icon = "✅"
+        elif in_progress or done_count > 0:
+            icon = "📖"
+        else:
+            icon = "▫️"
+
+        auto_open = in_progress or (0 < done_count < len(div_books))
+        label = f"{icon} {div.title} ({done_count}/{len(div_books)})"
+        with st.expander(label, expanded=auto_open):
+            st.markdown(_format_books_grid_html(div_books, completion), unsafe_allow_html=True)
 
 
 def _export_diary_markdown(state: LocalUserState) -> str:
@@ -315,15 +357,14 @@ def _render_plan_tab(
         st.success("Você está 100% em dia com seu plano de leitura!")
 
     st.subheader("🗺️ Mapa dos 66 Livros")
-    books = get_books()
+    books_by_code = {b.book_code: b for b in get_books()}
     completion = compute_book_completion(plan_map.values(), completed_days)
-    at_books = [b for b in books if b.testament == "AT"]
-    nt_books = [b for b in books if b.testament == "NT"]
+    at_col, nt_col = st.columns(2)
+    with at_col:
+        _render_testament_divisions("AT", "📜 Antigo Testamento", books_by_code, completion)
+    with nt_col:
+        _render_testament_divisions("NT", "✝️ Novo Testamento", books_by_code, completion)
 
-    st.caption("Antigo Testamento (39) · Passe o mouse sobre um livro para ver o percentual")
-    st.markdown(_format_books_grid_html(at_books, completion), unsafe_allow_html=True)
-    st.caption("Novo Testamento (27)")
-    st.markdown(_format_books_grid_html(nt_books, completion), unsafe_allow_html=True)
 
     st.subheader("📅 Navegar pelos 365 Dias")
     filter_opt = st.radio(

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterable
+from dataclasses import dataclass
 from datetime import date, timedelta
 
 from biblia_app.domain.models import (
@@ -109,3 +110,42 @@ def compute_recalibrated_start_date(next_unread_day: DayNumber, today_local: dat
     """Recalcula a data de início para que a próxima leitura pendente vire o 'Hoje'."""
     clamped_day = max(1, min(365, next_unread_day))
     return today_local - timedelta(days=clamped_day - 1)
+
+@dataclass(frozen=True, slots=True)
+class BibleDivision:
+    testament: str
+    title: str
+    book_codes: tuple[BookCode, ...]
+
+
+BIBLE_DIVISIONS: tuple[BibleDivision, ...] = (
+    BibleDivision("AT", "Pentateuco", ("GEN", "EXO", "LEV", "NUM", "DEU")),
+    BibleDivision(
+        "AT",
+        "Livros Históricos",
+        ("JOS", "JDG", "RUT", "1SA", "2SA", "1KI", "2KI", "1CH", "2CH", "EZR", "NEH", "EST"),
+    ),
+    BibleDivision("AT", "Livros Poéticos e Sapienciais", ("JOB", "PSA", "PRO", "ECC", "SNG")),
+    BibleDivision("AT", "Profetas Maiores", ("ISA", "JER", "LAM", "EZK", "DAN")),
+    BibleDivision(
+        "AT",
+        "Profetas Menores",
+        ("HOS", "JOL", "AMO", "OBA", "JON", "MIC", "NAM", "HAB", "ZEP", "HAG", "ZEC", "MAL"),
+    ),
+    BibleDivision("NT", "Evangelhos", ("MAT", "MRK", "LUK", "JHN")),
+    BibleDivision("NT", "Livro Histórico", ("ACT",)),
+    BibleDivision(
+        "NT",
+        "Epístolas Paulinas",
+        (
+            "ROM", "1CO", "2CO", "GAL", "EPH", "PHP", "COL",
+            "1TH", "2TH", "1TI", "2TI", "TIT", "PHM",
+        ),
+    ),
+    BibleDivision(
+        "NT",
+        "Epístolas Gerais",
+        ("HEB", "JAS", "1PE", "2PE", "1JN", "2JN", "3JN", "JUD"),
+    ),
+    BibleDivision("NT", "Livro Profético", ("REV",)),
+)
