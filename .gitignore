@@ -1,0 +1,25 @@
+# Ambiente virtual e empacotamento Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Caches de testes, lint e tipagem
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Segredos e credenciais (NUNCA subir para o GitHub)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Sistema operacional e logs locais
+.DS_Store
+Thumbs.db
+*.log

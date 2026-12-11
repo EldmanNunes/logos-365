@@ -1,0 +1,5944 @@
+[
+  {
+    "day": 1,
+    "raw_reference": "Gênesis 1,2",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "GEN",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "raw_reference": "Gênesis 3-5",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "raw_reference": "Gênesis 6-9",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 6,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "raw_reference": "Gênesis 10,11",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      },
+      {
+        "book_code": "GEN",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 11,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "raw_reference": "Gênesis 12-15",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 15,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "raw_reference": "Gênesis 16-19",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 16,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "raw_reference": "Gênesis 20-22",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "raw_reference": "Gênesis 23-26",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 23,
+        "start_verse": null,
+        "end_chapter": 26,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "raw_reference": "Gênesis 27-29",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 27,
+        "start_verse": null,
+        "end_chapter": 29,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "raw_reference": "Gênesis 30-32",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 30,
+        "start_verse": null,
+        "end_chapter": 32,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "raw_reference": "Gênesis 33-36",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 33,
+        "start_verse": null,
+        "end_chapter": 36,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "raw_reference": "Gênesis 37-39",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 37,
+        "start_verse": null,
+        "end_chapter": 39,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "raw_reference": "Gênesis 40-42",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 40,
+        "start_verse": null,
+        "end_chapter": 42,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "raw_reference": "Gênesis 43-46",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 43,
+        "start_verse": null,
+        "end_chapter": 46,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "raw_reference": "Gênesis 47-50",
+    "segments": [
+      {
+        "book_code": "GEN",
+        "start_chapter": 47,
+        "start_verse": null,
+        "end_chapter": 50,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "raw_reference": "Jó 1-4",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "raw_reference": "Jó 5-7",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "raw_reference": "Jó 8-10",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "raw_reference": "Jó 11-13",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "raw_reference": "Jó 14-17",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "raw_reference": "Jó 18-20",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "raw_reference": "Jó 21-24",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "raw_reference": "Jó 25-27",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 25,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "raw_reference": "Jó 28-31",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 28,
+        "start_verse": null,
+        "end_chapter": 31,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "raw_reference": "Jó 32-34",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 32,
+        "start_verse": null,
+        "end_chapter": 34,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "raw_reference": "Jó 35-37",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 35,
+        "start_verse": null,
+        "end_chapter": 37,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "raw_reference": "Jó 38-42",
+    "segments": [
+      {
+        "book_code": "JOB",
+        "start_chapter": 38,
+        "start_verse": null,
+        "end_chapter": 42,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "raw_reference": "Êxodo 1-4",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "raw_reference": "Êxodo 5-7",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "raw_reference": "Êxodo 8-10",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "raw_reference": "Êxodo 11-13",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 32,
+    "raw_reference": "Êxodo 14-17",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "raw_reference": "Êxodo 18-20",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "raw_reference": "Êxodo 21-24",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "raw_reference": "Êxodo 25-27",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 25,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 36,
+    "raw_reference": "Êxodo 28-31",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 28,
+        "start_verse": null,
+        "end_chapter": 31,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 37,
+    "raw_reference": "Êxodo 32-34",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 32,
+        "start_verse": null,
+        "end_chapter": 34,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 38,
+    "raw_reference": "Êxodo 35-37",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 35,
+        "start_verse": null,
+        "end_chapter": 37,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "raw_reference": "Êxodo 38-40",
+    "segments": [
+      {
+        "book_code": "EXO",
+        "start_chapter": 38,
+        "start_verse": null,
+        "end_chapter": 40,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "raw_reference": "Levítico 1-4",
+    "segments": [
+      {
+        "book_code": "LEV",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 41,
+    "raw_reference": "Levítico 5-7",
+    "segments": [
+      {
+        "book_code": "LEV",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "raw_reference": "Levítico 8-10",
+    "segments": [
+      {
+        "book_code": "LEV",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 43,
+    "raw_reference": "Levítico 11-13",
+    "segments": [
+      {
+        "book_code": "LEV",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 44,
+    "raw_reference": "Levítico 14-16",
+    "segments": [
+      {
+        "book_code": "LEV",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 45,
+    "raw_reference": "Levítico 17-19",
+    "segments": [
+      {
+        "book_code": "LEV",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 46,
+    "raw_reference": "Levítico 20-22, Salmo 95",
+    "segments": [
+      {
+        "book_code": "LEV",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 95,
+        "start_verse": null,
+        "end_chapter": 95,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 47,
+    "raw_reference": "Levítico 23-27",
+    "segments": [
+      {
+        "book_code": "LEV",
+        "start_chapter": 23,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 48,
+    "raw_reference": "Números 1-3",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 49,
+    "raw_reference": "Números 4-6",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 50,
+    "raw_reference": "Números 7-10",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 51,
+    "raw_reference": "Números 11-12:16, Salmo 90",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 11,
+        "start_verse": 1,
+        "end_chapter": 12,
+        "end_verse": 16
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 90,
+        "start_verse": null,
+        "end_chapter": 90,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 52,
+    "raw_reference": "Salmo 91; Números 12-14",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 91,
+        "start_verse": null,
+        "end_chapter": 91,
+        "end_verse": null
+      },
+      {
+        "book_code": "NUM",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 14,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 53,
+    "raw_reference": "Números 15-17",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 15,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "raw_reference": "Números 18-20",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 55,
+    "raw_reference": "Números 21-24",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 56,
+    "raw_reference": "Números 25-27",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 25,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 57,
+    "raw_reference": "Números 28-30",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 28,
+        "start_verse": null,
+        "end_chapter": 30,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "raw_reference": "Números 31-33",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 31,
+        "start_verse": null,
+        "end_chapter": 33,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 59,
+    "raw_reference": "Números 34-36",
+    "segments": [
+      {
+        "book_code": "NUM",
+        "start_chapter": 34,
+        "start_verse": null,
+        "end_chapter": 36,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 60,
+    "raw_reference": "Deuteronômio 1-3",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 61,
+    "raw_reference": "Deuteronômio 4-6",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 62,
+    "raw_reference": "Deuteronômio 7-9",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 63,
+    "raw_reference": "Deuteronômio 10-12",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 64,
+    "raw_reference": "Deuteronômio 13-16",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 65,
+    "raw_reference": "Deuteronômio 17-19",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 66,
+    "raw_reference": "Deuteronômio 20-22",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 67,
+    "raw_reference": "Deuteronômio 23-25",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 23,
+        "start_verse": null,
+        "end_chapter": 25,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 68,
+    "raw_reference": "Deuteronômio 26-28",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 26,
+        "start_verse": null,
+        "end_chapter": 28,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 69,
+    "raw_reference": "Deuteronômio 29-31",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 29,
+        "start_verse": null,
+        "end_chapter": 31,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 70,
+    "raw_reference": "Deuteronômio 32-34",
+    "segments": [
+      {
+        "book_code": "DEU",
+        "start_chapter": 32,
+        "start_verse": null,
+        "end_chapter": 34,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 71,
+    "raw_reference": "Josué 1-3",
+    "segments": [
+      {
+        "book_code": "JOS",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 72,
+    "raw_reference": "Josué 4-6",
+    "segments": [
+      {
+        "book_code": "JOS",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 73,
+    "raw_reference": "Josué 7-9",
+    "segments": [
+      {
+        "book_code": "JOS",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 74,
+    "raw_reference": "Josué 10-12",
+    "segments": [
+      {
+        "book_code": "JOS",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 75,
+    "raw_reference": "Josué 13-15",
+    "segments": [
+      {
+        "book_code": "JOS",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 15,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 76,
+    "raw_reference": "Josué 16-18",
+    "segments": [
+      {
+        "book_code": "JOS",
+        "start_chapter": 16,
+        "start_verse": null,
+        "end_chapter": 18,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 77,
+    "raw_reference": "Josué 19-21",
+    "segments": [
+      {
+        "book_code": "JOS",
+        "start_chapter": 19,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 78,
+    "raw_reference": "Josué 22-24",
+    "segments": [
+      {
+        "book_code": "JOS",
+        "start_chapter": 22,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 79,
+    "raw_reference": "Juízes 1-4",
+    "segments": [
+      {
+        "book_code": "JDG",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 80,
+    "raw_reference": "Juízes 5-8",
+    "segments": [
+      {
+        "book_code": "JDG",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 81,
+    "raw_reference": "Juízes 9-12",
+    "segments": [
+      {
+        "book_code": "JDG",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 82,
+    "raw_reference": "Juízes 13-15",
+    "segments": [
+      {
+        "book_code": "JDG",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 15,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 83,
+    "raw_reference": "Juízes 16-18",
+    "segments": [
+      {
+        "book_code": "JDG",
+        "start_chapter": 16,
+        "start_verse": null,
+        "end_chapter": 18,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 84,
+    "raw_reference": "Juízes 19-21",
+    "segments": [
+      {
+        "book_code": "JDG",
+        "start_chapter": 19,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 85,
+    "raw_reference": "Rute 1-4",
+    "segments": [
+      {
+        "book_code": "RUT",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 86,
+    "raw_reference": "1Samuel 1-4",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 87,
+    "raw_reference": "1Samuel 5-8",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 88,
+    "raw_reference": "1Samuel 9-12",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 89,
+    "raw_reference": "1Samuel 13-16",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 90,
+    "raw_reference": "1Samuel 17, 18; Salmo 23",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 18,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 23,
+        "start_verse": null,
+        "end_chapter": 23,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 91,
+    "raw_reference": "1Samuel 19:1-18; Salmo 11, 59",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 19,
+        "start_verse": 1,
+        "end_chapter": 19,
+        "end_verse": 18
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 11,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 59,
+        "start_verse": null,
+        "end_chapter": 59,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 92,
+    "raw_reference": "1Samuel 19:19-24; 20,21; Salmo 56, 142",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 19,
+        "start_verse": 19,
+        "end_chapter": 19,
+        "end_verse": 24
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 56,
+        "start_verse": null,
+        "end_chapter": 56,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 142,
+        "start_verse": null,
+        "end_chapter": 142,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 93,
+    "raw_reference": "1Samuel 22; Salmos 17, 34, 35",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 22,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 34,
+        "start_verse": null,
+        "end_chapter": 34,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 35,
+        "start_verse": null,
+        "end_chapter": 35,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 94,
+    "raw_reference": "Salmos 52, 109, 140",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 52,
+        "start_verse": null,
+        "end_chapter": 52,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 109,
+        "start_verse": null,
+        "end_chapter": 109,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 140,
+        "start_verse": null,
+        "end_chapter": 140,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 95,
+    "raw_reference": "Salmo 31, 64; 1Samuel 23:1-29",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 31,
+        "start_verse": null,
+        "end_chapter": 31,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 64,
+        "start_verse": null,
+        "end_chapter": 64,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 23,
+        "start_verse": 1,
+        "end_chapter": 23,
+        "end_verse": 29
+      }
+    ]
+  },
+  {
+    "day": 96,
+    "raw_reference": "Salmo 54,22; 1Samuel 24",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 54,
+        "start_verse": null,
+        "end_chapter": 54,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 22,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 24,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 97,
+    "raw_reference": "Salmos 63,12,57",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 63,
+        "start_verse": null,
+        "end_chapter": 63,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 57,
+        "start_verse": null,
+        "end_chapter": 57,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 98,
+    "raw_reference": "Salmos 58, 120; 1Samuel 25",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 58,
+        "start_verse": null,
+        "end_chapter": 58,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 120,
+        "start_verse": null,
+        "end_chapter": 120,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 25,
+        "start_verse": null,
+        "end_chapter": 25,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 99,
+    "raw_reference": "Salmo 141; 1Samuel 26,27",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 141,
+        "start_verse": null,
+        "end_chapter": 141,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 26,
+        "start_verse": null,
+        "end_chapter": 26,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 27,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 100,
+    "raw_reference": "1Samuel 28,29,30",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 28,
+        "start_verse": null,
+        "end_chapter": 28,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 29,
+        "start_verse": null,
+        "end_chapter": 29,
+        "end_verse": null
+      },
+      {
+        "book_code": "1SA",
+        "start_chapter": 30,
+        "start_verse": null,
+        "end_chapter": 30,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 101,
+    "raw_reference": "1Samuel 31; 2Samuel 1,2",
+    "segments": [
+      {
+        "book_code": "1SA",
+        "start_chapter": 31,
+        "start_verse": null,
+        "end_chapter": 31,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 102,
+    "raw_reference": "Salmo 101; 2Samuel 3,4",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 101,
+        "start_verse": null,
+        "end_chapter": 101,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 103,
+    "raw_reference": "2Samuel 5; Salmo 139; 2Samuel 6",
+    "segments": [
+      {
+        "book_code": "2SA",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 139,
+        "start_verse": null,
+        "end_chapter": 139,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 6,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 104,
+    "raw_reference": "Salmos 78,96",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 78,
+        "start_verse": null,
+        "end_chapter": 78,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 96,
+        "start_verse": null,
+        "end_chapter": 96,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 105,
+    "raw_reference": "Salmos 15,24,68",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 15,
+        "start_verse": null,
+        "end_chapter": 15,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 24,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 68,
+        "start_verse": null,
+        "end_chapter": 68,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 106,
+    "raw_reference": "Salmos 132,133",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 132,
+        "start_verse": null,
+        "end_chapter": 132,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 133,
+        "start_verse": null,
+        "end_chapter": 133,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 107,
+    "raw_reference": "Salmos 106, 105",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 106,
+        "start_verse": null,
+        "end_chapter": 106,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 105,
+        "start_verse": null,
+        "end_chapter": 105,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 108,
+    "raw_reference": "2Samuel 7; Salmos 16,2",
+    "segments": [
+      {
+        "book_code": "2SA",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 16,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 109,
+    "raw_reference": "Salmo 110; 2Samuel 8; Salmos 97,98",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 110,
+        "start_verse": null,
+        "end_chapter": 110,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 97,
+        "start_verse": null,
+        "end_chapter": 97,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 98,
+        "start_verse": null,
+        "end_chapter": 98,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 110,
+    "raw_reference": "Salmos 108,117,118",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 108,
+        "start_verse": null,
+        "end_chapter": 108,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 117,
+        "start_verse": null,
+        "end_chapter": 117,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 118,
+        "start_verse": null,
+        "end_chapter": 118,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 111,
+    "raw_reference": "Salmos 60,9,20",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 60,
+        "start_verse": null,
+        "end_chapter": 60,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 112,
+    "raw_reference": "2Samuel 9,10,11",
+    "segments": [
+      {
+        "book_code": "2SA",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 11,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 113,
+    "raw_reference": "2Samuel 12; Salmos 6,32",
+    "segments": [
+      {
+        "book_code": "2SA",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 6,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 32,
+        "start_verse": null,
+        "end_chapter": 32,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 114,
+    "raw_reference": "Salmos 33,38,39,21",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 33,
+        "start_verse": null,
+        "end_chapter": 33,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 38,
+        "start_verse": null,
+        "end_chapter": 38,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 39,
+        "start_verse": null,
+        "end_chapter": 39,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 115,
+    "raw_reference": "Salmos 40,41,51",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 40,
+        "start_verse": null,
+        "end_chapter": 40,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 41,
+        "start_verse": null,
+        "end_chapter": 41,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 51,
+        "start_verse": null,
+        "end_chapter": 51,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 116,
+    "raw_reference": "Salmos 103,104; 2Samuel 13",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 103,
+        "start_verse": null,
+        "end_chapter": 103,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 104,
+        "start_verse": null,
+        "end_chapter": 104,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 117,
+    "raw_reference": "Salmo 55; 2Samuel 14,15",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 55,
+        "start_verse": null,
+        "end_chapter": 55,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 14,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 15,
+        "start_verse": null,
+        "end_chapter": 15,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 118,
+    "raw_reference": "2Samuel 16; Salmo 7; 2Samuel 17",
+    "segments": [
+      {
+        "book_code": "2SA",
+        "start_chapter": 16,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 119,
+    "raw_reference": "Salmos 3,4,42",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 42,
+        "start_verse": null,
+        "end_chapter": 42,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 120,
+    "raw_reference": "Salmo 43,5,8",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 43,
+        "start_verse": null,
+        "end_chapter": 43,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 121,
+    "raw_reference": "Salmo 28,61,62",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 28,
+        "start_verse": null,
+        "end_chapter": 28,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 61,
+        "start_verse": null,
+        "end_chapter": 61,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 62,
+        "start_verse": null,
+        "end_chapter": 62,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 122,
+    "raw_reference": "Salmo 69,70,71,86",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 69,
+        "start_verse": null,
+        "end_chapter": 69,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 70,
+        "start_verse": null,
+        "end_chapter": 70,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 71,
+        "start_verse": null,
+        "end_chapter": 71,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 86,
+        "start_verse": null,
+        "end_chapter": 86,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 123,
+    "raw_reference": "Salmo 143, 2Samuel 18,19",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 143,
+        "start_verse": null,
+        "end_chapter": 143,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 18,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 19,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 124,
+    "raw_reference": "Salmos 122, 26, 27",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 122,
+        "start_verse": null,
+        "end_chapter": 122,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 26,
+        "start_verse": null,
+        "end_chapter": 26,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 27,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 125,
+    "raw_reference": "Salmos 141, 65; 2Samuel 20",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 141,
+        "start_verse": null,
+        "end_chapter": 141,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 65,
+        "start_verse": null,
+        "end_chapter": 65,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 126,
+    "raw_reference": "2Samuel 21; Salmos 29,30",
+    "segments": [
+      {
+        "book_code": "2SA",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 29,
+        "start_verse": null,
+        "end_chapter": 29,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 30,
+        "start_verse": null,
+        "end_chapter": 30,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 127,
+    "raw_reference": "Salmos 131, 18; 2Samuel 22-24; 1Reis 1",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 131,
+        "start_verse": null,
+        "end_chapter": 131,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 18,
+        "end_verse": null
+      },
+      {
+        "book_code": "2SA",
+        "start_chapter": 22,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      },
+      {
+        "book_code": "1KI",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 128,
+    "raw_reference": "Salmos 72, 145; 1Reis 2",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 72,
+        "start_verse": null,
+        "end_chapter": 72,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 145,
+        "start_verse": null,
+        "end_chapter": 145,
+        "end_verse": null
+      },
+      {
+        "book_code": "1KI",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 129,
+    "raw_reference": "1Reis 3,4,5",
+    "segments": [
+      {
+        "book_code": "1KI",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      },
+      {
+        "book_code": "1KI",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      },
+      {
+        "book_code": "1KI",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 130,
+    "raw_reference": "Salmos 99,100, 127, 128",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 99,
+        "start_verse": null,
+        "end_chapter": 99,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 100,
+        "start_verse": null,
+        "end_chapter": 100,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 127,
+        "start_verse": null,
+        "end_chapter": 127,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 128,
+        "start_verse": null,
+        "end_chapter": 128,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 131,
+    "raw_reference": "Provérbios 1-4",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 132,
+    "raw_reference": "Provérbios 5-7",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 133,
+    "raw_reference": "Provérbios 8-11",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 11,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 134,
+    "raw_reference": "Provérbios 12-15",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 15,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 135,
+    "raw_reference": "Provérbios 16-19",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 16,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 136,
+    "raw_reference": "Provérbios 20-23",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 23,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 137,
+    "raw_reference": "Provérbios 24-27",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 24,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 138,
+    "raw_reference": "Provérbios 28-30",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 28,
+        "start_verse": null,
+        "end_chapter": 30,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 139,
+    "raw_reference": "Provérbios 31; Eclesiastes 1,2",
+    "segments": [
+      {
+        "book_code": "PRO",
+        "start_chapter": 31,
+        "start_verse": null,
+        "end_chapter": 31,
+        "end_verse": null
+      },
+      {
+        "book_code": "ECC",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "ECC",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 140,
+    "raw_reference": "Eclesiastes 3-5",
+    "segments": [
+      {
+        "book_code": "ECC",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 141,
+    "raw_reference": "Eclesiastes 6-8",
+    "segments": [
+      {
+        "book_code": "ECC",
+        "start_chapter": 6,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 142,
+    "raw_reference": "Eclesiastes 9-11",
+    "segments": [
+      {
+        "book_code": "ECC",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 11,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 143,
+    "raw_reference": "Eclesiastes 12; Cantares 1,2",
+    "segments": [
+      {
+        "book_code": "ECC",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      },
+      {
+        "book_code": "SNG",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "SNG",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 144,
+    "raw_reference": "Cantares 3-5",
+    "segments": [
+      {
+        "book_code": "SNG",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 145,
+    "raw_reference": "Cantares 6-8",
+    "segments": [
+      {
+        "book_code": "SNG",
+        "start_chapter": 6,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 146,
+    "raw_reference": "1Reis 6-8",
+    "segments": [
+      {
+        "book_code": "1KI",
+        "start_chapter": 6,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 147,
+    "raw_reference": "1Reis 9-11",
+    "segments": [
+      {
+        "book_code": "1KI",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 11,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 148,
+    "raw_reference": "1Reis 12-14",
+    "segments": [
+      {
+        "book_code": "1KI",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 14,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 149,
+    "raw_reference": "1Reis 15-17",
+    "segments": [
+      {
+        "book_code": "1KI",
+        "start_chapter": 15,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 150,
+    "raw_reference": "1Reis 18-20",
+    "segments": [
+      {
+        "book_code": "1KI",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 151,
+    "raw_reference": "1Reis 21,22; 2Reis 1",
+    "segments": [
+      {
+        "book_code": "1KI",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      },
+      {
+        "book_code": "1KI",
+        "start_chapter": 22,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      },
+      {
+        "book_code": "2KI",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 152,
+    "raw_reference": "2Reis 2-4",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 153,
+    "raw_reference": "2Reis 5-7",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 154,
+    "raw_reference": "2Reis 8-10",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 155,
+    "raw_reference": "2Reis 11-14:20",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 11,
+        "start_verse": 1,
+        "end_chapter": 14,
+        "end_verse": 20
+      }
+    ]
+  },
+  {
+    "day": 156,
+    "raw_reference": "Joel 1-3",
+    "segments": [
+      {
+        "book_code": "JOL",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 157,
+    "raw_reference": "2Reis 14:21-25; Jonas 1-4",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 14,
+        "start_verse": 21,
+        "end_chapter": 14,
+        "end_verse": 25
+      },
+      {
+        "book_code": "JON",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 158,
+    "raw_reference": "2Reis 14:26-29; Amós 1-3",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 14,
+        "start_verse": 26,
+        "end_chapter": 14,
+        "end_verse": 29
+      },
+      {
+        "book_code": "AMO",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 159,
+    "raw_reference": "Amós 4-6",
+    "segments": [
+      {
+        "book_code": "AMO",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 160,
+    "raw_reference": "Amós 7-9",
+    "segments": [
+      {
+        "book_code": "AMO",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 161,
+    "raw_reference": "2Reis 15-17",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 15,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 162,
+    "raw_reference": "Oséias 1-4",
+    "segments": [
+      {
+        "book_code": "HOS",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 163,
+    "raw_reference": "Oséias 5-7",
+    "segments": [
+      {
+        "book_code": "HOS",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 164,
+    "raw_reference": "Oséias 8-10",
+    "segments": [
+      {
+        "book_code": "HOS",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 165,
+    "raw_reference": "Oséias 11-14",
+    "segments": [
+      {
+        "book_code": "HOS",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 14,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 166,
+    "raw_reference": "2Reis 18; Salmo 44",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 18,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 44,
+        "start_verse": null,
+        "end_chapter": 44,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 167,
+    "raw_reference": "2Reis 19:1-34; Salmo 73",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 19,
+        "start_verse": 1,
+        "end_chapter": 19,
+        "end_verse": 34
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 73,
+        "start_verse": null,
+        "end_chapter": 73,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 168,
+    "raw_reference": "2Reis 19:35-37; Salmos 92, 93",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 19,
+        "start_verse": 35,
+        "end_chapter": 19,
+        "end_verse": 37
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 92,
+        "start_verse": null,
+        "end_chapter": 92,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 93,
+        "start_verse": null,
+        "end_chapter": 93,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 169,
+    "raw_reference": "Salmos 46, 75, 76",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 46,
+        "start_verse": null,
+        "end_chapter": 46,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 75,
+        "start_verse": null,
+        "end_chapter": 75,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 76,
+        "start_verse": null,
+        "end_chapter": 76,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 170,
+    "raw_reference": "Isaías 1-3",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 171,
+    "raw_reference": "Isaías 4-6",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 172,
+    "raw_reference": "Isaías 7-9",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 173,
+    "raw_reference": "Isaías 10-13",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 174,
+    "raw_reference": "Isaías 14-17",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 17,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 175,
+    "raw_reference": "Isaías 18-21",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 18,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 176,
+    "raw_reference": "Isaías 22-25",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 22,
+        "start_verse": null,
+        "end_chapter": 25,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 177,
+    "raw_reference": "Isaías 26-28",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 26,
+        "start_verse": null,
+        "end_chapter": 28,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 178,
+    "raw_reference": "Isaías 29-30",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 29,
+        "start_verse": null,
+        "end_chapter": 30,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 179,
+    "raw_reference": "Isaías 31-33",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 31,
+        "start_verse": null,
+        "end_chapter": 33,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 180,
+    "raw_reference": "Isaías 34-36",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 34,
+        "start_verse": null,
+        "end_chapter": 36,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 181,
+    "raw_reference": "Isaías 37-39",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 37,
+        "start_verse": null,
+        "end_chapter": 39,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 182,
+    "raw_reference": "Isaías 40-42",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 40,
+        "start_verse": null,
+        "end_chapter": 42,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 183,
+    "raw_reference": "Isaías 43-45",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 43,
+        "start_verse": null,
+        "end_chapter": 45,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 184,
+    "raw_reference": "Isaías 46-48",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 46,
+        "start_verse": null,
+        "end_chapter": 48,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 185,
+    "raw_reference": "Isaías 49-51",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 49,
+        "start_verse": null,
+        "end_chapter": 51,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 186,
+    "raw_reference": "Isaías 52-54",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 52,
+        "start_verse": null,
+        "end_chapter": 54,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 187,
+    "raw_reference": "Isaías 55-57",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 55,
+        "start_verse": null,
+        "end_chapter": 57,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 188,
+    "raw_reference": "Isaías 58-60",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 58,
+        "start_verse": null,
+        "end_chapter": 60,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 189,
+    "raw_reference": "Isaías 61-63",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 61,
+        "start_verse": null,
+        "end_chapter": 63,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 190,
+    "raw_reference": "Isaías 64-66",
+    "segments": [
+      {
+        "book_code": "ISA",
+        "start_chapter": 64,
+        "start_verse": null,
+        "end_chapter": 66,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 191,
+    "raw_reference": "Miquéias 1-4",
+    "segments": [
+      {
+        "book_code": "MIC",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 192,
+    "raw_reference": "Miquéias 5-7",
+    "segments": [
+      {
+        "book_code": "MIC",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 193,
+    "raw_reference": "Naum 1-3",
+    "segments": [
+      {
+        "book_code": "NAM",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 194,
+    "raw_reference": "2Reis 20,21",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      },
+      {
+        "book_code": "2KI",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 195,
+    "raw_reference": "Sofonias 1-3",
+    "segments": [
+      {
+        "book_code": "ZEP",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 196,
+    "raw_reference": "Habacuque 1-3",
+    "segments": [
+      {
+        "book_code": "HAB",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 197,
+    "raw_reference": "2Reis 22-23; Salmo 74",
+    "segments": [
+      {
+        "book_code": "2KI",
+        "start_chapter": 22,
+        "start_verse": null,
+        "end_chapter": 23,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 74,
+        "start_verse": null,
+        "end_chapter": 74,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 198,
+    "raw_reference": "Salmos 79, 94; 2Reis 24:1-16",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 79,
+        "start_verse": null,
+        "end_chapter": 79,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 94,
+        "start_verse": null,
+        "end_chapter": 94,
+        "end_verse": null
+      },
+      {
+        "book_code": "2KI",
+        "start_chapter": 24,
+        "start_verse": 1,
+        "end_chapter": 24,
+        "end_verse": 16
+      }
+    ]
+  },
+  {
+    "day": 199,
+    "raw_reference": "Salmo 88; 2Reis 24:17-20, 25",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 88,
+        "start_verse": null,
+        "end_chapter": 88,
+        "end_verse": null
+      },
+      {
+        "book_code": "2KI",
+        "start_chapter": 24,
+        "start_verse": 17,
+        "end_chapter": 24,
+        "end_verse": 20
+      },
+      {
+        "book_code": "2KI",
+        "start_chapter": 25,
+        "start_verse": null,
+        "end_chapter": 25,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 200,
+    "raw_reference": "Obadias; Jeremias 1,2",
+    "segments": [
+      {
+        "book_code": "OBA",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "JER",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "JER",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 201,
+    "raw_reference": "Jeremias 3-5",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 202,
+    "raw_reference": "Jeremias 6-8",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 6,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 203,
+    "raw_reference": "Jeremias 9-12",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 204,
+    "raw_reference": "Jeremias 13; Salmos 13,14",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 14,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 205,
+    "raw_reference": "Salmos 36, 37, 49",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 36,
+        "start_verse": null,
+        "end_chapter": 36,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 37,
+        "start_verse": null,
+        "end_chapter": 37,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 49,
+        "start_verse": null,
+        "end_chapter": 49,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 206,
+    "raw_reference": "Salmos 53, 77, 89",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 53,
+        "start_verse": null,
+        "end_chapter": 53,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 77,
+        "start_verse": null,
+        "end_chapter": 77,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 89,
+        "start_verse": null,
+        "end_chapter": 89,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 207,
+    "raw_reference": "Salmo 123",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 123,
+        "start_verse": null,
+        "end_chapter": 123,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 208,
+    "raw_reference": "Salmos 25, 50, 67",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 25,
+        "start_verse": null,
+        "end_chapter": 25,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 50,
+        "start_verse": null,
+        "end_chapter": 50,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 67,
+        "start_verse": null,
+        "end_chapter": 67,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 209,
+    "raw_reference": "Salmos 102, 130",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 102,
+        "start_verse": null,
+        "end_chapter": 102,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 130,
+        "start_verse": null,
+        "end_chapter": 130,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 210,
+    "raw_reference": "Jeremias 14-16",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 211,
+    "raw_reference": "Jeremias 17-20",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 212,
+    "raw_reference": "Jeremias 21-23",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 23,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 213,
+    "raw_reference": "Jeremias 24-26",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 24,
+        "start_verse": null,
+        "end_chapter": 26,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 214,
+    "raw_reference": "Jeremias 27-29",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 27,
+        "start_verse": null,
+        "end_chapter": 29,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 215,
+    "raw_reference": "Jeremias 30-32",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 30,
+        "start_verse": null,
+        "end_chapter": 32,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 216,
+    "raw_reference": "Jeremias 33-36",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 33,
+        "start_verse": null,
+        "end_chapter": 36,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 217,
+    "raw_reference": "Jeremias 37-39",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 37,
+        "start_verse": null,
+        "end_chapter": 39,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 218,
+    "raw_reference": "Jeremias 40-42",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 40,
+        "start_verse": null,
+        "end_chapter": 42,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 219,
+    "raw_reference": "Jeremias 43-46",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 43,
+        "start_verse": null,
+        "end_chapter": 46,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 220,
+    "raw_reference": "Jeremias 47-49",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 47,
+        "start_verse": null,
+        "end_chapter": 49,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 221,
+    "raw_reference": "Jeremias 50-52",
+    "segments": [
+      {
+        "book_code": "JER",
+        "start_chapter": 50,
+        "start_verse": null,
+        "end_chapter": 52,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 222,
+    "raw_reference": "Lamentações 1-5",
+    "segments": [
+      {
+        "book_code": "LAM",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 223,
+    "raw_reference": "1Crônicas 1-3",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 224,
+    "raw_reference": "1Crônicas 4-6",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 225,
+    "raw_reference": "1Crônicas 7-9",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 226,
+    "raw_reference": "1Crônicas 10-13",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 227,
+    "raw_reference": "1Crônicas 14-16",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 228,
+    "raw_reference": "1Crônicas 17-19",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 229,
+    "raw_reference": "1Crônicas 20-23",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 23,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 230,
+    "raw_reference": "1Crônicas 24-26",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 24,
+        "start_verse": null,
+        "end_chapter": 26,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 231,
+    "raw_reference": "1Crônicas 27-29",
+    "segments": [
+      {
+        "book_code": "1CH",
+        "start_chapter": 27,
+        "start_verse": null,
+        "end_chapter": 29,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 232,
+    "raw_reference": "2Crônicas 1-3",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 233,
+    "raw_reference": "2Crônicas 4-6",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 234,
+    "raw_reference": "2Crônicas 7-9",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 235,
+    "raw_reference": "2Crônicas 10-13",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 236,
+    "raw_reference": "2Crônicas 14-16",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 237,
+    "raw_reference": "2Crônicas 17-19",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 238,
+    "raw_reference": "Salmo 82; 2Crônicas 20; Salmo 83",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 82,
+        "start_verse": null,
+        "end_chapter": 82,
+        "end_verse": null
+      },
+      {
+        "book_code": "2CH",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 83,
+        "start_verse": null,
+        "end_chapter": 83,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 239,
+    "raw_reference": "Salmos 47, 48, 115",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 47,
+        "start_verse": null,
+        "end_chapter": 47,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 48,
+        "start_verse": null,
+        "end_chapter": 48,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 115,
+        "start_verse": null,
+        "end_chapter": 115,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 240,
+    "raw_reference": "2Crônicas 21-24",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 241,
+    "raw_reference": "2Crônicas 25-27",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 25,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 242,
+    "raw_reference": "2Crônicas 28, 29; Salmo 80",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 28,
+        "start_verse": null,
+        "end_chapter": 28,
+        "end_verse": null
+      },
+      {
+        "book_code": "2CH",
+        "start_chapter": 29,
+        "start_verse": null,
+        "end_chapter": 29,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 80,
+        "start_verse": null,
+        "end_chapter": 80,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 243,
+    "raw_reference": "2Crônicas 30-32",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 30,
+        "start_verse": null,
+        "end_chapter": 32,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 244,
+    "raw_reference": "2Crônicas 33-36",
+    "segments": [
+      {
+        "book_code": "2CH",
+        "start_chapter": 33,
+        "start_verse": null,
+        "end_chapter": 36,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 245,
+    "raw_reference": "Ezequiel 1-3",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 246,
+    "raw_reference": "Ezequiel 4-7",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 247,
+    "raw_reference": "Ezequiel 8-11",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 11,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 248,
+    "raw_reference": "Ezequiel 12-14",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 14,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 249,
+    "raw_reference": "Ezequiel 15-18",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 15,
+        "start_verse": null,
+        "end_chapter": 18,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 250,
+    "raw_reference": "Ezequiel 19-21",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 19,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 251,
+    "raw_reference": "Ezequiel 22-24",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 22,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 252,
+    "raw_reference": "Ezequiel 25-27",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 25,
+        "start_verse": null,
+        "end_chapter": 27,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 253,
+    "raw_reference": "Ezequiel 28-30",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 28,
+        "start_verse": null,
+        "end_chapter": 30,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 254,
+    "raw_reference": "Ezequiel 31-33",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 31,
+        "start_verse": null,
+        "end_chapter": 33,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 255,
+    "raw_reference": "Ezequiel 34-36",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 34,
+        "start_verse": null,
+        "end_chapter": 36,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 256,
+    "raw_reference": "Ezequiel 37-39",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 37,
+        "start_verse": null,
+        "end_chapter": 39,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 257,
+    "raw_reference": "Ezequiel 40-42",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 40,
+        "start_verse": null,
+        "end_chapter": 42,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 258,
+    "raw_reference": "Ezequiel 43-45",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 43,
+        "start_verse": null,
+        "end_chapter": 45,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 259,
+    "raw_reference": "Ezequiel 46-48",
+    "segments": [
+      {
+        "book_code": "EZK",
+        "start_chapter": 46,
+        "start_verse": null,
+        "end_chapter": 48,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 260,
+    "raw_reference": "Daniel 1-3",
+    "segments": [
+      {
+        "book_code": "DAN",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 261,
+    "raw_reference": "Daniel 4-6",
+    "segments": [
+      {
+        "book_code": "DAN",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 262,
+    "raw_reference": "Daniel 7-9",
+    "segments": [
+      {
+        "book_code": "DAN",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 263,
+    "raw_reference": "Daniel 10-12",
+    "segments": [
+      {
+        "book_code": "DAN",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 264,
+    "raw_reference": "Esdras 1; Salmos 85,126, 137",
+    "segments": [
+      {
+        "book_code": "EZR",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 85,
+        "start_verse": null,
+        "end_chapter": 85,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 126,
+        "start_verse": null,
+        "end_chapter": 126,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 137,
+        "start_verse": null,
+        "end_chapter": 137,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 265,
+    "raw_reference": "Esdras 2; Salmos 1, 121",
+    "segments": [
+      {
+        "book_code": "EZR",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 121,
+        "start_verse": null,
+        "end_chapter": 121,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 266,
+    "raw_reference": "Salmo 119",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 119,
+        "start_verse": null,
+        "end_chapter": 119,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 267,
+    "raw_reference": "Esdras 3:1-7; Salmos 107, 111",
+    "segments": [
+      {
+        "book_code": "EZR",
+        "start_chapter": 3,
+        "start_verse": 1,
+        "end_chapter": 3,
+        "end_verse": 7
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 107,
+        "start_verse": null,
+        "end_chapter": 107,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 111,
+        "start_verse": null,
+        "end_chapter": 111,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 268,
+    "raw_reference": "Salmos 112, 113, 114",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 112,
+        "start_verse": null,
+        "end_chapter": 112,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 113,
+        "start_verse": null,
+        "end_chapter": 113,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 114,
+        "start_verse": null,
+        "end_chapter": 114,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 269,
+    "raw_reference": "Esdras 3:8-13; Salmos 66, 84,116",
+    "segments": [
+      {
+        "book_code": "EZR",
+        "start_chapter": 3,
+        "start_verse": 8,
+        "end_chapter": 3,
+        "end_verse": 13
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 66,
+        "start_verse": null,
+        "end_chapter": 66,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 84,
+        "start_verse": null,
+        "end_chapter": 84,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 116,
+        "start_verse": null,
+        "end_chapter": 116,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 270,
+    "raw_reference": "Salmos 125, 129; Esdras 4; Ageu 1,2",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 125,
+        "start_verse": null,
+        "end_chapter": 125,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 129,
+        "start_verse": null,
+        "end_chapter": 129,
+        "end_verse": null
+      },
+      {
+        "book_code": "EZR",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      },
+      {
+        "book_code": "HAG",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "HAG",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 271,
+    "raw_reference": "Zacarias 1-3",
+    "segments": [
+      {
+        "book_code": "ZEC",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 272,
+    "raw_reference": "Zacarias 4-6",
+    "segments": [
+      {
+        "book_code": "ZEC",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 273,
+    "raw_reference": "Zacarias 7-10",
+    "segments": [
+      {
+        "book_code": "ZEC",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 274,
+    "raw_reference": "Zacarias 11-14",
+    "segments": [
+      {
+        "book_code": "ZEC",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 14,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 275,
+    "raw_reference": "Esdras 5, 6:1-15; Salmo 138",
+    "segments": [
+      {
+        "book_code": "EZR",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      },
+      {
+        "book_code": "EZR",
+        "start_chapter": 6,
+        "start_verse": 1,
+        "end_chapter": 6,
+        "end_verse": 15
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 138,
+        "start_verse": null,
+        "end_chapter": 138,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 276,
+    "raw_reference": "Esdras 6:16-22; Salmos 81, 134",
+    "segments": [
+      {
+        "book_code": "EZR",
+        "start_chapter": 6,
+        "start_verse": 16,
+        "end_chapter": 6,
+        "end_verse": 22
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 81,
+        "start_verse": null,
+        "end_chapter": 81,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 134,
+        "start_verse": null,
+        "end_chapter": 134,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 277,
+    "raw_reference": "Salmos 135, 136, 146",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 135,
+        "start_verse": null,
+        "end_chapter": 135,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 136,
+        "start_verse": null,
+        "end_chapter": 136,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 146,
+        "start_verse": null,
+        "end_chapter": 146,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 278,
+    "raw_reference": "Salmo 87; Esdras 7-8",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 87,
+        "start_verse": null,
+        "end_chapter": 87,
+        "end_verse": null
+      },
+      {
+        "book_code": "EZR",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 279,
+    "raw_reference": "Esdras 9,10; Ester 1,2",
+    "segments": [
+      {
+        "book_code": "EZR",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      },
+      {
+        "book_code": "EZR",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      },
+      {
+        "book_code": "EST",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "EST",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 280,
+    "raw_reference": "Salmo 10, 45; Ester 3, 4:1-9",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 45,
+        "start_verse": null,
+        "end_chapter": 45,
+        "end_verse": null
+      },
+      {
+        "book_code": "EST",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      },
+      {
+        "book_code": "EST",
+        "start_chapter": 4,
+        "start_verse": 1,
+        "end_chapter": 4,
+        "end_verse": 9
+      }
+    ]
+  },
+  {
+    "day": 281,
+    "raw_reference": "Ester 4:10-17; 5-7",
+    "segments": [
+      {
+        "book_code": "EST",
+        "start_chapter": 4,
+        "start_verse": 10,
+        "end_chapter": 4,
+        "end_verse": 17
+      },
+      {
+        "book_code": "EST",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 282,
+    "raw_reference": "Ester 8-10; Salmo 124",
+    "segments": [
+      {
+        "book_code": "EST",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 124,
+        "start_verse": null,
+        "end_chapter": 124,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 283,
+    "raw_reference": "Neemias 1-3",
+    "segments": [
+      {
+        "book_code": "NEH",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 284,
+    "raw_reference": "Salmos 147-149",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 147,
+        "start_verse": null,
+        "end_chapter": 149,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 285,
+    "raw_reference": "Neemias 4-6",
+    "segments": [
+      {
+        "book_code": "NEH",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 286,
+    "raw_reference": "Salmos 150, 19; Neemias 7",
+    "segments": [
+      {
+        "book_code": "PSA",
+        "start_chapter": 150,
+        "start_verse": null,
+        "end_chapter": 150,
+        "end_verse": null
+      },
+      {
+        "book_code": "PSA",
+        "start_chapter": 19,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      },
+      {
+        "book_code": "NEH",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 287,
+    "raw_reference": "Neemias 8-10",
+    "segments": [
+      {
+        "book_code": "NEH",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 288,
+    "raw_reference": "Neemias 11-13",
+    "segments": [
+      {
+        "book_code": "NEH",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 289,
+    "raw_reference": "Malaquias 1-4",
+    "segments": [
+      {
+        "book_code": "MAL",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 290,
+    "raw_reference": "Mateus 1-4",
+    "segments": [
+      {
+        "book_code": "MAT",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 291,
+    "raw_reference": "Mateus 5-7",
+    "segments": [
+      {
+        "book_code": "MAT",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 292,
+    "raw_reference": "Mateus 8-11",
+    "segments": [
+      {
+        "book_code": "MAT",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 11,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 293,
+    "raw_reference": "Mateus 12-15",
+    "segments": [
+      {
+        "book_code": "MAT",
+        "start_chapter": 12,
+        "start_verse": null,
+        "end_chapter": 15,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 294,
+    "raw_reference": "Mateus 16-19",
+    "segments": [
+      {
+        "book_code": "MAT",
+        "start_chapter": 16,
+        "start_verse": null,
+        "end_chapter": 19,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 295,
+    "raw_reference": "Mateus 20-22",
+    "segments": [
+      {
+        "book_code": "MAT",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 296,
+    "raw_reference": "Mateus 23-25",
+    "segments": [
+      {
+        "book_code": "MAT",
+        "start_chapter": 23,
+        "start_verse": null,
+        "end_chapter": 25,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 297,
+    "raw_reference": "Mateus 26-28",
+    "segments": [
+      {
+        "book_code": "MAT",
+        "start_chapter": 26,
+        "start_verse": null,
+        "end_chapter": 28,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 298,
+    "raw_reference": "Marcos 1-3",
+    "segments": [
+      {
+        "book_code": "MRK",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 299,
+    "raw_reference": "Marcos 4-6",
+    "segments": [
+      {
+        "book_code": "MRK",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 300,
+    "raw_reference": "Marcos 7-10",
+    "segments": [
+      {
+        "book_code": "MRK",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 301,
+    "raw_reference": "Marcos 11-13",
+    "segments": [
+      {
+        "book_code": "MRK",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 302,
+    "raw_reference": "Marcos 14-16",
+    "segments": [
+      {
+        "book_code": "MRK",
+        "start_chapter": 14,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 303,
+    "raw_reference": "Lucas 1-4",
+    "segments": [
+      {
+        "book_code": "LUK",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 304,
+    "raw_reference": "Lucas 5-8",
+    "segments": [
+      {
+        "book_code": "LUK",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 305,
+    "raw_reference": "Lucas 9-12",
+    "segments": [
+      {
+        "book_code": "LUK",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 306,
+    "raw_reference": "Lucas 13-16",
+    "segments": [
+      {
+        "book_code": "LUK",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 307,
+    "raw_reference": "Lucas 17-20",
+    "segments": [
+      {
+        "book_code": "LUK",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 20,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 308,
+    "raw_reference": "Lucas 21-24",
+    "segments": [
+      {
+        "book_code": "LUK",
+        "start_chapter": 21,
+        "start_verse": null,
+        "end_chapter": 24,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 309,
+    "raw_reference": "João 1-4",
+    "segments": [
+      {
+        "book_code": "JHN",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 310,
+    "raw_reference": "João 5-8",
+    "segments": [
+      {
+        "book_code": "JHN",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 311,
+    "raw_reference": "João 9-12",
+    "segments": [
+      {
+        "book_code": "JHN",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 312,
+    "raw_reference": "João 13-16",
+    "segments": [
+      {
+        "book_code": "JHN",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 313,
+    "raw_reference": "João 17-21",
+    "segments": [
+      {
+        "book_code": "JHN",
+        "start_chapter": 17,
+        "start_verse": null,
+        "end_chapter": 21,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 314,
+    "raw_reference": "Atos 1-3",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 315,
+    "raw_reference": "Atos 4-6",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 316,
+    "raw_reference": "Atos 7-9",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 317,
+    "raw_reference": "Atos 10-14",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 14,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 318,
+    "raw_reference": "Tiago 1,2",
+    "segments": [
+      {
+        "book_code": "JAS",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "JAS",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 319,
+    "raw_reference": "Tiago 3-5",
+    "segments": [
+      {
+        "book_code": "JAS",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 320,
+    "raw_reference": "Gálatas 1-3",
+    "segments": [
+      {
+        "book_code": "GAL",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 321,
+    "raw_reference": "Gálatas 4-6",
+    "segments": [
+      {
+        "book_code": "GAL",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 322,
+    "raw_reference": "Atos 15 a 18:11",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 15,
+        "start_verse": 1,
+        "end_chapter": 18,
+        "end_verse": 11
+      }
+    ]
+  },
+  {
+    "day": 323,
+    "raw_reference": "1Tessalonicenses 1-5",
+    "segments": [
+      {
+        "book_code": "1TH",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 324,
+    "raw_reference": "2Tessalonicenses 1-3; Atos 18:12 - 19:10",
+    "segments": [
+      {
+        "book_code": "2TH",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      },
+      {
+        "book_code": "ACT",
+        "start_chapter": 18,
+        "start_verse": 12,
+        "end_chapter": 19,
+        "end_verse": 10
+      }
+    ]
+  },
+  {
+    "day": 325,
+    "raw_reference": "1Coríntios 1-4",
+    "segments": [
+      {
+        "book_code": "1CO",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 326,
+    "raw_reference": "1Coríntios 5-8",
+    "segments": [
+      {
+        "book_code": "1CO",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 8,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 327,
+    "raw_reference": "1Coríntios 9-12",
+    "segments": [
+      {
+        "book_code": "1CO",
+        "start_chapter": 9,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 328,
+    "raw_reference": "1Coríntios 13-16",
+    "segments": [
+      {
+        "book_code": "1CO",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 329,
+    "raw_reference": "Atos 19:11-20:1; 2Coríntios 1-3",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 19,
+        "start_verse": 11,
+        "end_chapter": 20,
+        "end_verse": 1
+      },
+      {
+        "book_code": "2CO",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 330,
+    "raw_reference": "2Coríntios 4-6",
+    "segments": [
+      {
+        "book_code": "2CO",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 331,
+    "raw_reference": "2Coríntios 7-9",
+    "segments": [
+      {
+        "book_code": "2CO",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 332,
+    "raw_reference": "2Coríntios 10-13; Atos 20:2",
+    "segments": [
+      {
+        "book_code": "2CO",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      },
+      {
+        "book_code": "ACT",
+        "start_chapter": 20,
+        "start_verse": 2,
+        "end_chapter": 20,
+        "end_verse": 2
+      }
+    ]
+  },
+  {
+    "day": 333,
+    "raw_reference": "Romanos 1-4",
+    "segments": [
+      {
+        "book_code": "ROM",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 334,
+    "raw_reference": "Romanos 5-6",
+    "segments": [
+      {
+        "book_code": "ROM",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 335,
+    "raw_reference": "Romanos 7-9",
+    "segments": [
+      {
+        "book_code": "ROM",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 336,
+    "raw_reference": "Romanos 10-12",
+    "segments": [
+      {
+        "book_code": "ROM",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 337,
+    "raw_reference": "Romanos 13-16",
+    "segments": [
+      {
+        "book_code": "ROM",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 16,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 338,
+    "raw_reference": "Atos 20-22",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 20,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 339,
+    "raw_reference": "Atos 23-25",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 23,
+        "start_verse": null,
+        "end_chapter": 25,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 340,
+    "raw_reference": "Atos 26-28",
+    "segments": [
+      {
+        "book_code": "ACT",
+        "start_chapter": 26,
+        "start_verse": null,
+        "end_chapter": 28,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 341,
+    "raw_reference": "Efésios 1-3",
+    "segments": [
+      {
+        "book_code": "EPH",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 342,
+    "raw_reference": "Efésios 4-6",
+    "segments": [
+      {
+        "book_code": "EPH",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 343,
+    "raw_reference": "Filipenses 1-4",
+    "segments": [
+      {
+        "book_code": "PHP",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 344,
+    "raw_reference": "Colossenses 1-4",
+    "segments": [
+      {
+        "book_code": "COL",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 345,
+    "raw_reference": "Hebreus 1-4",
+    "segments": [
+      {
+        "book_code": "HEB",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 346,
+    "raw_reference": "Hebreus 5-7",
+    "segments": [
+      {
+        "book_code": "HEB",
+        "start_chapter": 5,
+        "start_verse": null,
+        "end_chapter": 7,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 347,
+    "raw_reference": "Hebreus 8-10",
+    "segments": [
+      {
+        "book_code": "HEB",
+        "start_chapter": 8,
+        "start_verse": null,
+        "end_chapter": 10,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 348,
+    "raw_reference": "Hebreus 11-13",
+    "segments": [
+      {
+        "book_code": "HEB",
+        "start_chapter": 11,
+        "start_verse": null,
+        "end_chapter": 13,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 349,
+    "raw_reference": "Filemon; 1Pedro 1,2",
+    "segments": [
+      {
+        "book_code": "PHM",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "1PE",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "1PE",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 350,
+    "raw_reference": "1Pedro 3-5",
+    "segments": [
+      {
+        "book_code": "1PE",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 351,
+    "raw_reference": "2Pedro 1-3",
+    "segments": [
+      {
+        "book_code": "2PE",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 352,
+    "raw_reference": "1Timóteo 1-3",
+    "segments": [
+      {
+        "book_code": "1TI",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 353,
+    "raw_reference": "1Timóteo 4-6",
+    "segments": [
+      {
+        "book_code": "1TI",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 354,
+    "raw_reference": "Tito 1-3",
+    "segments": [
+      {
+        "book_code": "TIT",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 355,
+    "raw_reference": "2Timóteo 1-4",
+    "segments": [
+      {
+        "book_code": "2TI",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 4,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 356,
+    "raw_reference": "1 João 1,2",
+    "segments": [
+      {
+        "book_code": "1JN",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "1JN",
+        "start_chapter": 2,
+        "start_verse": null,
+        "end_chapter": 2,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 357,
+    "raw_reference": "1 João 3-5",
+    "segments": [
+      {
+        "book_code": "1JN",
+        "start_chapter": 3,
+        "start_verse": null,
+        "end_chapter": 5,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 358,
+    "raw_reference": "2 João; 3 João; Judas",
+    "segments": [
+      {
+        "book_code": "2JN",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "3JN",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      },
+      {
+        "book_code": "JUD",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 1,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 359,
+    "raw_reference": "Apocalipse 1-3",
+    "segments": [
+      {
+        "book_code": "REV",
+        "start_chapter": 1,
+        "start_verse": null,
+        "end_chapter": 3,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 360,
+    "raw_reference": "Apocalipse 4-6",
+    "segments": [
+      {
+        "book_code": "REV",
+        "start_chapter": 4,
+        "start_verse": null,
+        "end_chapter": 6,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 361,
+    "raw_reference": "Apocalipse 7-9",
+    "segments": [
+      {
+        "book_code": "REV",
+        "start_chapter": 7,
+        "start_verse": null,
+        "end_chapter": 9,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 362,
+    "raw_reference": "Apocalipse 10-12",
+    "segments": [
+      {
+        "book_code": "REV",
+        "start_chapter": 10,
+        "start_verse": null,
+        "end_chapter": 12,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 363,
+    "raw_reference": "Apocalipse 13-15",
+    "segments": [
+      {
+        "book_code": "REV",
+        "start_chapter": 13,
+        "start_verse": null,
+        "end_chapter": 15,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 364,
+    "raw_reference": "Apocalipse 16-18",
+    "segments": [
+      {
+        "book_code": "REV",
+        "start_chapter": 16,
+        "start_verse": null,
+        "end_chapter": 18,
+        "end_verse": null
+      }
+    ]
+  },
+  {
+    "day": 365,
+    "raw_reference": "Apocalipse 19-22",
+    "segments": [
+      {
+        "book_code": "REV",
+        "start_chapter": 19,
+        "start_verse": null,
+        "end_chapter": 22,
+        "end_verse": null
+      }
+    ]
+  }
+]
