@@ -23,3 +23,6 @@ htmlcov/
 .DS_Store
 Thumbs.db
 *.log
+
+# Dados locais de progresso e diario
+.local_data/

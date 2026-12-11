@@ -1,0 +1,446 @@
+from __future__ import annotations
+
+import html
+from pathlib import Path
+from urllib.parse import quote_plus
+
+import streamlit as st
+
+from biblia_app.adapters.bible_sqlite import BookInfo, SQLiteBibleRepository
+from biblia_app.adapters.local_store import (
+    LocalProgressStore,
+    LocalUserState,
+    load_plan_entries,
+    today_in_timezone,
+)
+from biblia_app.domain.models import DailyPlanEntry, PlanType, Verse
+from biblia_app.domain.progress import (
+    calculate_streak,
+    compute_book_completion,
+    compute_expected_day,
+    compute_recalibrated_start_date,
+    estimate_reading_minutes,
+    find_pending_days,
+)
+from biblia_app.ui.theme import PaperTheme, build_reader_css
+
+ROOT_DIR = Path(__file__).resolve().parent
+ASSETS_DIR = ROOT_DIR / "assets"
+DB_PATH = ASSETS_DIR / "bible_blivre.db"
+PLANS_DIR = ASSETS_DIR / "plans"
+LOCAL_STATE_PATH = ROOT_DIR / ".local_data" / "user_state.json"
+
+TIMEZONE_OPTIONS = (
+    "America/Sao_Paulo",
+    "America/Manaus",
+    "America/Fortaleza",
+    "America/Belem",
+    "Europe/Lisbon",
+    "UTC",
+)
+
+
+@st.cache_resource
+def get_bible_repo() -> SQLiteBibleRepository:
+    return SQLiteBibleRepository(DB_PATH)
+
+
+@st.cache_resource
+def get_progress_store() -> LocalProgressStore:
+    return LocalProgressStore(LOCAL_STATE_PATH)
+
+
+@st.cache_data
+def get_plan_map(plan_type: PlanType) -> dict[int, DailyPlanEntry]:
+    entries = load_plan_entries(PLANS_DIR, plan_type)
+    return {entry.day: entry for entry in entries}
+
+
+@st.cache_data
+def get_books() -> list[BookInfo]:
+    return get_bible_repo().list_books()
+
+
+def _format_bible_html(verses: list[Verse]) -> str:
+    parts: list[str] = ['<div class="bible-reader-box">']
+    current_header: tuple[str, int] | None = None
+    for verse in verses:
+        header = (verse.book_name, verse.chapter)
+        if header != current_header:
+            if current_header is not None:
+                parts.append("</p>")
+            title = html.escape(f"{verse.book_name} {verse.chapter}")
+            parts.append(f'<div class="bible-chapter-title">{title}</div><p>')
+            current_header = header
+        safe_text = html.escape(verse.text)
+        parts.append(f'<span class="verse-num">{verse.verse}</span>{safe_text} ')
+    if current_header is not None:
+        parts.append("</p>")
+    parts.append("</div>")
+    return "".join(parts)
+
+
+def _format_books_grid_html(
+    books: list[BookInfo],
+    completion: dict[str, float],
+) -> str:
+    tiles: list[str] = ['<div class="books-grid">']
+    for book in books:
+        ratio = completion.get(book.book_code, 0.0)
+        pct = round(ratio * 100)
+        if pct >= 100:
+            bg, fg = "#2D6A4F", "#FFFFFF"
+        elif pct > 0:
+            bg, fg = "#FDE68A", "#3B2F2F"
+        else:
+            bg, fg = "#E6E1D6", "#4B5563"
+        tooltip = html.escape(f"{book.book_name}: {pct}% concluído")
+        label = html.escape(book.book_name)
+        tiles.append(
+            f'<div class="book-tile" title="{tooltip}" '
+            f'style="background:{bg};color:{fg};">{label}</div>'
+        )
+    tiles.append("</div>")
+    return "".join(tiles)
+
+
+def _export_diary_markdown(state: LocalUserState) -> str:
+    lines: list[str] = ["# Logos 365 — Meu Diário de Leitura\n"]
+    notes_map = state.reflections.get(state.chosen_plan.value, {})
+    if notes_map:
+        lines.append(f"## Reflexões ({state.chosen_plan.value.title()})\n")
+        for day in sorted(notes_map.keys(), reverse=True):
+            entry = notes_map[day]
+            lines.append(
+                f"### Dia {day} · {entry.raw_reference}\n"
+                f"*Atualizado em {entry.updated_at.strftime('%d/%m/%Y %H:%M')}*\n\n"
+                f"{entry.note_text}\n"
+            )
+    if state.favorites:
+        lines.append("\n## Versículos Favoritos\n")
+        for fav in state.favorites:
+            lines.append(
+                f"- **{fav.reference_label}** ({fav.saved_on.strftime('%d/%m/%Y')}): "
+                f"\"{fav.text}\"\n"
+            )
+    return "\n".join(lines)
+
+
+def _render_sidebar(store: LocalProgressStore, state: LocalUserState) -> tuple[int, PaperTheme]:
+    with st.sidebar:
+        st.header("⚙️ Configurações")
+
+        plan_choice = st.radio(
+            "Plano de leitura",
+            options=[PlanType.CHRONOLOGICAL, PlanType.SEQUENTIAL],
+            index=0 if state.chosen_plan == PlanType.CHRONOLOGICAL else 1,
+            format_func=lambda p: "Cronológico" if p == PlanType.CHRONOLOGICAL else "Sequencial",
+        )
+        start_date = st.date_input("Início do plano", value=state.plan_start_date)
+        tz_idx = TIMEZONE_OPTIONS.index(state.timezone) if state.timezone in TIMEZONE_OPTIONS else 0
+        tz_choice = st.selectbox("Fuso horário", options=TIMEZONE_OPTIONS, index=tz_idx)
+
+        if (
+            plan_choice != state.chosen_plan
+            or start_date != state.plan_start_date
+            or tz_choice != state.timezone
+        ):
+            state.chosen_plan = plan_choice
+            state.plan_start_date = start_date
+            state.timezone = tz_choice
+            store.save(state)
+            st.rerun()
+
+        st.divider()
+        st.subheader("👁️ Conforto de Leitura")
+        font_size = st.slider("Tamanho da fonte", min_value=15, max_value=24, value=18)
+        paper_theme = st.radio(
+            "Tema do papel",
+            options=[PaperTheme.LIGHT, PaperTheme.SEPIA, PaperTheme.DARK],
+            format_func=lambda t: t.value,
+            horizontal=True,
+        )
+        st.caption("Tradução: Bíblia Livre (BLIVRE · CC-BY)")
+    return font_size, paper_theme
+
+
+def _render_header(state: LocalUserState, expected_day: int) -> None:
+    plan_key = state.chosen_plan.value
+    completed_map = state.completed_days.get(plan_key, {})
+    today_local = today_in_timezone(state.timezone)
+    snap = calculate_streak(
+        reading_dates=completed_map.values(),
+        today_local=today_local,
+        total_days_completed=len(completed_map),
+    )
+
+    st.title("📖 Logos 365")
+    col1, col2, col3 = st.columns(3)
+    col1.metric(
+        "🔥 Sequência Atual",
+        f"{snap.current_streak} dia(s)",
+        delta=f"Recorde: {snap.longest_streak} dia(s)",
+    )
+    pct = (snap.total_days_completed / 365) * 100
+    col2.metric("📊 Progresso no Ano", f"{snap.total_days_completed} / 365", delta=f"{pct:.1f}%")
+    if snap.unlocked_milestones:
+        badges = " ".join(f"🏅{m}d" for m in snap.unlocked_milestones)
+    else:
+        badges = f"Meta do dia: Dia {expected_day}"
+    col3.metric("🎯 Conquistas", badges)
+    st.progress(min(1.0, snap.total_days_completed / 365))
+
+
+def _render_today_tab(
+    store: LocalProgressStore,
+    state: LocalUserState,
+    plan_map: dict[int, DailyPlanEntry],
+    expected_day: int,
+) -> None:
+    if "selected_day" not in st.session_state:
+        st.session_state["selected_day"] = expected_day
+
+    selected_day = int(st.session_state["selected_day"])
+    nav1, nav2, nav3, nav4 = st.columns([1, 3, 1, 1])
+    if nav1.button("◀ Anterior", disabled=selected_day <= 1, use_container_width=True):
+        st.session_state["selected_day"] = selected_day - 1
+        st.rerun()
+    if nav3.button("Próximo ▶", disabled=selected_day >= 365, use_container_width=True):
+        st.session_state["selected_day"] = selected_day + 1
+        st.rerun()
+    if nav4.button("Hoje", disabled=selected_day == expected_day, use_container_width=True):
+        st.session_state["selected_day"] = expected_day
+        st.rerun()
+
+    entry = plan_map[selected_day]
+    verses = get_bible_repo().get_entry_verses(entry)
+    est_min = estimate_reading_minutes(verses)
+    nav2.markdown(
+        f"<div style='text-align:center;font-weight:700;padding-top:6px;'>"
+        f"Dia {selected_day} de 365 · {html.escape(entry.raw_reference)} "
+        f"<span style='opacity:0.7;font-weight:400;'>(~{est_min} min)</span></div>",
+        unsafe_allow_html=True,
+    )
+
+    ext_url = f"https://www.bibliaonline.com.br/nvi/busca?q={quote_plus(entry.raw_reference)}"
+    st.caption(f"Passagem: **{entry.raw_reference}** · [Comparar noutra versão ↗]({ext_url})")
+
+    st.markdown(_format_bible_html(verses), unsafe_allow_html=True)
+    st.write("")
+
+    plan_key = state.chosen_plan.value
+    completed_map = state.completed_days.get(plan_key, {})
+    is_done = selected_day in completed_map
+
+    action_col1, action_col2 = st.columns([3, 1])
+    if not is_done:
+        if action_col1.button(
+            f"✅ Concluir Leitura do Dia {selected_day}",
+            type="primary",
+            use_container_width=True,
+        ):
+            store.mark_day(state, selected_day)
+            st.toast(f"Dia {selected_day} concluído!")
+            st.rerun()
+    else:
+        done_date = completed_map[selected_day].strftime("%d/%m/%Y")
+        action_col1.success(f"Leitura concluída em {done_date}")
+        if action_col2.button("Desfazer", use_container_width=True):
+            store.unmark_day(state, selected_day)
+            st.rerun()
+
+    with st.expander("⭐ Guardar ou copiar um versículo de hoje"):
+        if verses:
+            labels = [f"{v.book_name} {v.chapter}:{v.verse}" for v in verses]
+            chosen_idx = st.selectbox(
+                "Escolha o versículo",
+                options=list(range(len(verses))),
+                format_func=lambda idx: f"{labels[idx]} — {verses[idx].text[:70]}...",
+            )
+            chosen_v = verses[chosen_idx]
+            ref_label = labels[chosen_idx]
+            st.code(f'"{chosen_v.text}"\n— {ref_label} (BLIVRE)', language=None)
+            is_fav = any(f.reference_label == ref_label for f in state.favorites)
+            fav_btn_label = "💔 Remover dos Favoritos" if is_fav else "⭐ Salvar nos Favoritos"
+            if st.button(fav_btn_label):
+                store.toggle_favorite(state, ref_label, chosen_v.text)
+                st.toast("Favoritos atualizados!")
+                st.rerun()
+
+    with st.expander(f"📝 Minha Reflexão do Dia {selected_day}"):
+        existing = state.reflections.get(plan_key, {}).get(selected_day)
+        note_val = existing.note_text if existing else ""
+        new_note = st.text_area(
+            "O que chamou sua atenção hoje?",
+            value=note_val,
+            height=130,
+            key=f"note_{plan_key}_{selected_day}",
+        )
+        if st.button("💾 Salvar Reflexão", key=f"save_note_{plan_key}_{selected_day}"):
+            store.save_reflection(state, selected_day, entry.raw_reference, new_note)
+            st.toast("Reflexão salva!")
+            st.rerun()
+
+
+def _render_plan_tab(
+    store: LocalProgressStore,
+    state: LocalUserState,
+    plan_map: dict[int, DailyPlanEntry],
+    expected_day: int,
+) -> None:
+    plan_key = state.chosen_plan.value
+    completed_days = set(state.completed_days.get(plan_key, {}).keys())
+    pending = find_pending_days(expected_day, completed_days)
+
+    if pending:
+        st.warning(f"Você tem **{len(pending)} dia(s) pendente(s)** até hoje (Dia {expected_day}).")
+        p_col1, p_col2 = st.columns([2, 2])
+        day_to_mark = p_col1.selectbox(
+            "Regularizar dia pendente",
+            options=pending,
+            format_func=lambda d: f"Dia {d} · {plan_map[d].raw_reference}",
+        )
+        if p_col1.button("✅ Marcar pendente como lido"):
+            store.mark_day(state, day_to_mark)
+            st.rerun()
+
+        if p_col2.button("🔄 Reajustar plano para retomar de hoje"):
+            today_local = today_in_timezone(state.timezone)
+            state.plan_start_date = compute_recalibrated_start_date(pending[0], today_local)
+            store.save(state)
+            st.session_state["selected_day"] = pending[0]
+            st.toast("Plano reajustado sem atrasos!")
+            st.rerun()
+    else:
+        st.success("Você está 100% em dia com seu plano de leitura!")
+
+    st.subheader("🗺️ Mapa dos 66 Livros")
+    books = get_books()
+    completion = compute_book_completion(plan_map.values(), completed_days)
+    at_books = [b for b in books if b.testament == "AT"]
+    nt_books = [b for b in books if b.testament == "NT"]
+
+    st.caption("Antigo Testamento (39) · Passe o mouse sobre um livro para ver o percentual")
+    st.markdown(_format_books_grid_html(at_books, completion), unsafe_allow_html=True)
+    st.caption("Novo Testamento (27)")
+    st.markdown(_format_books_grid_html(nt_books, completion), unsafe_allow_html=True)
+
+    st.subheader("📅 Navegar pelos 365 Dias")
+    filter_opt = st.radio(
+        "Filtrar",
+        options=["Pendentes", "Concluídos", "Todos"],
+        horizontal=True,
+    )
+    days_list = sorted(plan_map.keys())
+    if filter_opt == "Pendentes":
+        days_list = [d for d in days_list if d not in completed_days]
+    elif filter_opt == "Concluídos":
+        days_list = [d for d in days_list if d in completed_days]
+
+    if days_list:
+        picked = st.selectbox(
+            "Selecionar dia para abrir na aba Leitura de Hoje",
+            options=days_list,
+            format_func=lambda d: (
+                f"{'✅' if d in completed_days else '⬜'} Dia {d} · {plan_map[d].raw_reference}"
+            ),
+        )
+        if st.button("📖 Abrir dia selecionado"):
+            st.session_state["selected_day"] = picked
+            st.toast(f"Dia {picked} carregado! Clique na aba '📖 Leitura de Hoje'.")
+
+
+def _render_diary_tab(state: LocalUserState) -> None:
+    st.download_button(
+        "⬇️ Exportar Diário e Favoritos (.md)",
+        data=_export_diary_markdown(state),
+        file_name="logos_365_diario.md",
+        mime="text/markdown",
+    )
+    view_mode = st.radio("Exibir", options=["Reflexões", "Versículos Favoritos"], horizontal=True)
+    search_filter = st.text_input("Filtrar anotações ou versículos").strip().lower()
+
+    if view_mode == "Reflexões":
+        notes_map = state.reflections.get(state.chosen_plan.value, {})
+        if not notes_map:
+            st.info("Você ainda não salvou reflexões neste plano.")
+            return
+        for day in sorted(notes_map.keys(), reverse=True):
+            entry = notes_map[day]
+            haystack = f"{entry.raw_reference} {entry.note_text}".lower()
+            if search_filter and search_filter not in haystack:
+                continue
+            with st.container(border=True):
+                st.markdown(f"**Dia {day} · {entry.raw_reference}**")
+                st.caption(entry.updated_at.strftime("Atualizado em %d/%m/%Y às %H:%M"))
+                st.write(entry.note_text)
+    else:
+        if not state.favorites:
+            st.info("Você ainda não salvou versículos favoritos.")
+            return
+        for fav in state.favorites:
+            haystack = f"{fav.reference_label} {fav.text}".lower()
+            if search_filter and search_filter not in haystack:
+                continue
+            with st.container(border=True):
+                st.markdown(f"**{fav.reference_label}** · *{fav.saved_on.strftime('%d/%m/%Y')}*")
+                st.write(fav.text)
+
+
+def _render_search_tab(store: LocalProgressStore, state: LocalUserState) -> None:
+    s_col1, s_col2 = st.columns([3, 1])
+    query = s_col1.text_input(
+        "Buscar palavra ou frase na Bíblia (BLIVRE)",
+        placeholder="Ex: pastor",
+    )
+    testament_opt = s_col2.selectbox("Escopo", options=["Todos", "AT", "NT"])
+    if not query.strip():
+        st.caption("Digite uma ou mais palavras para pesquisar instantaneamente em toda a Bíblia.")
+        return
+
+    testament = None if testament_opt == "Todos" else testament_opt
+    results = get_bible_repo().search_verses(query, testament=testament, limit=30)
+    if not results:
+        st.info("Nenhum versículo encontrado para essa busca.")
+        return
+
+    st.caption(f"Mostrando {len(results)} resultado(s):")
+    for idx, verse in enumerate(results):
+        ref_label = f"{verse.book_name} {verse.chapter}:{verse.verse}"
+        with st.container(border=True):
+            r_col1, r_col2 = st.columns([5, 1])
+            r_col1.markdown(f"**{ref_label}** — {verse.text}")
+            if r_col2.button("⭐", key=f"search_fav_{idx}_{ref_label}", help="Favoritar versículo"):
+                store.toggle_favorite(state, ref_label, verse.text)
+                st.toast(f"{ref_label} atualizado nos favoritos!")
+
+
+def main() -> None:
+    st.set_page_config(page_title="Logos 365 · Leitura Bíblica", page_icon="📖", layout="wide")
+    store = get_progress_store()
+    state = store.load()
+
+    font_size, paper_theme = _render_sidebar(store, state)
+    st.markdown(build_reader_css(font_size, paper_theme), unsafe_allow_html=True)
+
+    today_local = today_in_timezone(state.timezone)
+    expected_day = compute_expected_day(state.plan_start_date, today_local)
+    plan_map = get_plan_map(state.chosen_plan)
+
+    _render_header(state, expected_day)
+
+    tab_today, tab_plan, tab_diary, tab_search = st.tabs(
+        ["📖 Leitura de Hoje", "📅 Plano & 66 Livros", "📝 Diário & Favoritos", "🔍 Buscar"]
+    )
+    with tab_today:
+        _render_today_tab(store, state, plan_map, expected_day)
+    with tab_plan:
+        _render_plan_tab(store, state, plan_map, expected_day)
+    with tab_diary:
+        _render_diary_tab(state)
+    with tab_search:
+        _render_search_tab(store, state)
+
+
+if __name__ == "__main__":
+    main()
