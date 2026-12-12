@@ -161,6 +161,8 @@ def _render_auth_screen(supabase_url: str, supabase_key: str) -> None:
                     except Exception as exc:
                         st.error(f"Não foi possível criar a conta: {exc}")
 
+    _render_footer()
+
 
 def _resolve_store_and_state() -> tuple[ProgressStore, LocalUserState]:
     creds = _get_supabase_credentials()
@@ -836,6 +838,16 @@ def _render_search_tab(store: ProgressStore, state: LocalUserState) -> None:
                 store.toggle_favorite(state, ref_label, verse.text)
                 st.toast(f"{ref_label} atualizado nos favoritos!")
 
+def _render_footer() -> None:
+    st.divider()
+    st.markdown(
+        "<div style='text-align:center;font-size:0.8rem;opacity:0.65;padding-bottom:0.5rem;'>"
+        "© 2026 Logos 365 · Desenvolvido por Éldman de Oliveira Nunes · "
+        "Texto bíblico: Bíblia Livre (CC-BY)"
+        "</div>",
+        unsafe_allow_html=True,
+    )
+
 
 def main() -> None:
     page_icon = str(LOGO_PATH) if LOGO_PATH.exists() else "📖"
@@ -844,7 +856,6 @@ def main() -> None:
         page_icon=page_icon,
         layout="wide",
     )
-
     store, state = _resolve_store_and_state()
 
     font_size, paper_theme = _render_sidebar(store, state)
@@ -874,6 +885,8 @@ def main() -> None:
         _render_diary_tab(store, state)
     with tab_search:
         _render_search_tab(store, state)
+
+    _render_footer()
 
 
 if __name__ == "__main__":
