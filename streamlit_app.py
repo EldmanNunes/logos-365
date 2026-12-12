@@ -34,6 +34,7 @@ from biblia_app.domain.progress import (
 )
 from biblia_app.ui.theme import PaperTheme, build_reader_css
 
+LOGO_PATH = Path(__file__).resolve().parent / "assets" / "images" / "logo.png"
 ROOT_DIR = Path(__file__).resolve().parent
 ASSETS_DIR = ROOT_DIR / "assets"
 DB_PATH = ASSETS_DIR / "bible_blivre.db"
@@ -105,8 +106,11 @@ def _get_supabase_credentials() -> tuple[str, str] | None:
 def _render_auth_screen(supabase_url: str, supabase_key: str) -> None:
     _, center, _ = st.columns([1, 2, 1])
     with center:
-        st.title("📖 Logos 365")
-        st.caption("Seu plano de leitura bíblica anual, diário espiritual e progresso na nuvem.")
+        if LOGO_PATH.exists():
+            _, logo_col, _ = st.columns([1, 1, 1])
+            logo_col.image(str(LOGO_PATH), width=150)
+            st.title("Logos 365")
+            st.caption("Sua jornada diária pela Palavra de Deus.")
 
         tab_login, tab_signup = st.tabs(["Entrar", "Criar conta"])
         with tab_login, st.form("login_form"):
@@ -286,10 +290,15 @@ def _export_diary_markdown(state: LocalUserState) -> str:
 
 def _render_sidebar(store: ProgressStore, state: LocalUserState) -> tuple[int, PaperTheme]:
     with st.sidebar:
+
+        if LOGO_PATH.exists():
+            _, s_logo, _ = st.columns([1, 2, 1])
+            s_logo.image(str(LOGO_PATH), width=120)
+
         if isinstance(state, CloudUserState):
             st.caption(f"☁️ Conectado: **{state.email}**")
             c1, c2 = st.columns(2)
-            if c1.button("🔄 Sincronizar", use_container_width=True):
+            if c1.button("🔄 Sync", use_container_width=True):
                 st.session_state["user_state"] = store.load()
                 st.toast("Dados atualizados da nuvem!")
                 st.rerun()
@@ -379,7 +388,7 @@ def _render_header(state: LocalUserState, expected_day: int) -> None:
         total_days_completed=len(completed_map),
     )
 
-    st.title("📖 Logos 365")
+    st.title("Logos 365")
     col1, col2, col3 = st.columns(3)
     col1.metric(
         "🔥 Sequência Atual",
@@ -829,7 +838,13 @@ def _render_search_tab(store: ProgressStore, state: LocalUserState) -> None:
 
 
 def main() -> None:
-    st.set_page_config(page_title="Logos 365 · Leitura Bíblica", page_icon="📖", layout="wide")
+    page_icon = str(LOGO_PATH) if LOGO_PATH.exists() else "📖"
+    st.set_page_config(
+        page_title="Logos 365 · Leitura Bíblica",
+        page_icon=page_icon,
+        layout="wide",
+    )
+
     store, state = _resolve_store_and_state()
 
     font_size, paper_theme = _render_sidebar(store, state)
