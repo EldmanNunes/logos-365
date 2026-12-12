@@ -612,6 +612,155 @@ def _render_diary_tab(store: ProgressStore, state: LocalUserState) -> None:
                     st.toast("Favorito removido!")
                     st.rerun()
 
+def _render_browse_tab(store: ProgressStore, state: LocalUserState) -> None:
+    books = get_bible_repo().list_books()
+    if not books:
+        st.info("Nenhum livro disponível no banco bíblico.")
+        return
+
+    books_by_code: dict[str, BookInfo] = {b.book_code: b for b in books}
+    book_idx_by_code: dict[str, int] = {b.book_code: idx for idx, b in enumerate(books)}
+
+    pending_target = st.session_state.pop("_browse_target", None)
+    if isinstance(pending_target, tuple) and len(pending_target) == 3:
+        st.session_state["browse_testament"] = str(pending_target[0])
+        st.session_state["browse_book_code"] = str(pending_target[1])
+        st.session_state["browse_last_book"] = str(pending_target[1])
+        st.session_state["browse_chapter"] = int(pending_target[2])
+
+    st.session_state.setdefault("browse_testament", "Antigo Testamento")
+    st.session_state.setdefault("browse_book_code", books[0].book_code)
+    st.session_state.setdefault("browse_last_book", books[0].book_code)
+    st.session_state.setdefault("browse_chapter", 1)
+
+    sel1, sel2, sel3 = st.columns([1.4, 2.0, 1.0])
+    testament_label = sel1.selectbox(
+        "Testamento",
+        options=["Antigo Testamento", "Novo Testamento"],
+        key="browse_testament",
+    )
+    testament_code = "AT" if testament_label == "Antigo Testamento" else "NT"
+    filtered_books = [b for b in books if b.testament == testament_code]
+    filtered_codes = [b.book_code for b in filtered_books]
+
+    if st.session_state.get("browse_book_code") not in filtered_codes:
+        st.session_state["browse_book_code"] = filtered_codes[0]
+        st.session_state["browse_last_book"] = filtered_codes[0]
+        st.session_state["browse_chapter"] = 1
+
+    book_names = {b.book_code: b.book_name for b in filtered_books}
+    selected_code = str(
+        sel2.selectbox(
+            "Livro",
+            options=filtered_codes,
+            format_func=lambda code: book_names[code],
+            key="browse_book_code",
+        )
+    )
+    selected_book = books_by_code[selected_code]
+
+    if st.session_state.get("browse_last_book") != selected_code:
+        st.session_state["browse_last_book"] = selected_code
+        st.session_state["browse_chapter"] = 1
+
+    current_ch = int(st.session_state.get("browse_chapter", 1))
+    if not (1 <= current_ch <= selected_book.chapters_count):
+        st.session_state["browse_chapter"] = 1
+
+    selected_chapter = int(
+        sel3.selectbox(
+            "Capítulo",
+            options=list(range(1, selected_book.chapters_count + 1)),
+            key="browse_chapter",
+        )
+    )
+
+    verses = get_bible_repo().get_chapter_verses(selected_code, selected_chapter)
+    est_min = estimate_reading_minutes(verses)
+    ref_title = f"{selected_book.book_name} {selected_chapter}"
+    book_pos = book_idx_by_code[selected_code]
+    has_prev = selected_chapter > 1 or book_pos > 0
+    has_next = selected_chapter < selected_book.chapters_count or book_pos < len(books) - 1
+
+    nav1, nav2, nav3 = st.columns([1.2, 3.0, 1.2])
+    if nav1.button(
+        "⬅️ Anterior",
+        disabled=not has_prev,
+        use_container_width=True,
+        key="browse_prev_btn",
+    ):
+        if selected_chapter > 1:
+            st.session_state["_browse_target"] = (
+                testament_label,
+                selected_code,
+                selected_chapter - 1,
+            )
+        else:
+            prev_book = books[book_pos - 1]
+            prev_t = "Antigo Testamento" if prev_book.testament == "AT" else "Novo Testamento"
+            st.session_state["_browse_target"] = (
+                prev_t,
+                prev_book.book_code,
+                prev_book.chapters_count,
+            )
+        st.rerun()
+
+    nav2.markdown(
+        f"<div style='text-align:center;font-weight:700;padding-top:6px;'>"
+        f"{html.escape(ref_title)} "
+        f"<span style='opacity:0.7;font-weight:400;'>"
+        f"({len(verses)} versículos · ~{est_min} min)</span></div>",
+        unsafe_allow_html=True,
+    )
+
+    if nav3.button(
+        "Próximo ➡️",
+        disabled=not has_next,
+        use_container_width=True,
+        key="browse_next_btn",
+    ):
+        if selected_chapter < selected_book.chapters_count:
+            st.session_state["_browse_target"] = (
+                testament_label,
+                selected_code,
+                selected_chapter + 1,
+            )
+        else:
+            next_book = books[book_pos + 1]
+            next_t = "Antigo Testamento" if next_book.testament == "AT" else "Novo Testamento"
+            st.session_state["_browse_target"] = (next_t, next_book.book_code, 1)
+        st.rerun()
+
+    ext_url = f"https://www.bibliaonline.com.br/nvi/busca?q={quote_plus(ref_title)}"
+    st.caption(
+        f"Consulta livre (não altera o progresso do plano) · "
+        f"[Comparar noutra versão ↗]({ext_url})"
+    )
+
+    st.markdown(_format_bible_html(verses), unsafe_allow_html=True)
+    st.write("")
+
+    with st.expander("⭐ Guardar ou copiar um versículo deste capítulo"):
+        if verses:
+            labels = [f"{v.book_name} {v.chapter}:{v.verse}" for v in verses]
+            chosen_idx = int(
+                st.selectbox(
+                    "Escolha o versículo",
+                    options=list(range(len(verses))),
+                    format_func=lambda idx: f"{labels[idx]} — {verses[idx].text[:70]}...",
+                    key="browse_fav_verse",
+                )
+            )
+            chosen_v = verses[chosen_idx]
+            ref_label = labels[chosen_idx]
+            st.code(f'"{chosen_v.text}"\n— {ref_label} (BLIVRE)', language=None)
+            is_fav = any(f.reference_label == ref_label for f in state.favorites)
+            fav_btn_label = "💔 Remover dos Favoritos" if is_fav else "⭐ Salvar nos Favoritos"
+            if st.button(fav_btn_label, key="browse_fav_btn"):
+                store.toggle_favorite(state, ref_label, chosen_v.text)
+                st.toast("Favoritos atualizados!")
+                st.rerun()
+
 def _render_search_tab(store: ProgressStore, state: LocalUserState) -> None:
     s_col1, s_col2, s_col3 = st.columns([3, 1, 1])
     query = s_col1.text_input(
@@ -691,14 +840,21 @@ def main() -> None:
     plan_map = get_plan_map(state.chosen_plan)
 
     _render_header(state, expected_day)
-
-    tab_today, tab_plan, tab_diary, tab_search = st.tabs(
-        ["📖 Leitura de Hoje", "📅 Plano & 66 Livros", "📝 Diário & Favoritos", "🔍 Buscar"]
+    tab_today, tab_plan, tab_browse, tab_diary, tab_search = st.tabs(
+        [
+            "📖 Hoje",
+            "📅 Progresso",
+            "📚 Bíblia",
+            "📝 Diário",
+            "🔍 Buscar",
+        ]
     )
     with tab_today:
         _render_today_tab(store, state, plan_map, expected_day)
     with tab_plan:
         _render_plan_tab(store, state, plan_map, expected_day)
+    with tab_browse:
+        _render_browse_tab(store, state)
     with tab_diary:
         _render_diary_tab(store, state)
     with tab_search:

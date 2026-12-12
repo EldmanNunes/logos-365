@@ -78,6 +78,17 @@ class SQLiteBibleRepository:
             verses.extend(self.get_segment_verses(segment))
         return verses
 
+    def get_chapter_verses(self, book_code: BookCode, chapter: int) -> list[Verse]:
+        sql = """
+            SELECT book_code, book_name, chapter, verse, text
+            FROM verses
+            WHERE book_code = ? AND chapter = ?
+            ORDER BY verse ASC
+        """
+        with contextlib.closing(self._connect()) as conn:
+            rows = conn.execute(sql, (book_code, chapter)).fetchall()
+        return [self._row_to_verse(row) for row in rows]
+
     @staticmethod
     def _build_fts_query(query: str) -> str | None:
         tokens = _FTS_TOKEN_RE.findall(query)
