@@ -179,25 +179,24 @@ def _resolve_store_and_state() -> tuple[ProgressStore, LocalUserState]:
     state = st.session_state["user_state"]
     return store, state
 
-
 def _format_bible_html(verses: list[Verse]) -> str:
     parts: list[str] = ['<div class="bible-reader-box">']
     current_header: tuple[str, int] | None = None
     for verse in verses:
         header = (verse.book_name, verse.chapter)
         if header != current_header:
-            if current_header is not None:
-                parts.append("</p>")
             title = html.escape(f"{verse.book_name} {verse.chapter}")
-            parts.append(f'<div class="bible-chapter-title">{title}</div><p>')
+            parts.append(f'<div class="bible-chapter-title">{title}</div>')
             current_header = header
         safe_text = html.escape(verse.text)
-        parts.append(f'<span class="verse-num">{verse.verse}</span>{safe_text} ')
-    if current_header is not None:
-        parts.append("</p>")
+        parts.append(
+            f'<div class="verse-line">'
+            f'<span class="verse-num">{verse.verse}</span>'
+            f'<span class="verse-text">{safe_text}</span>'
+            f"</div>"
+        )
     parts.append("</div>")
     return "".join(parts)
-
 
 def _format_books_grid_html(
     books: list[BookInfo],

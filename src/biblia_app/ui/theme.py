@@ -29,22 +29,36 @@ def build_reader_css(font_size_px: int, paper: PaperTheme) -> str:
         border-radius: 12px;
         border: 1px solid rgba(128, 128, 128, 0.18);
         font-size: {font_size_px}px;
-        line-height: 1.75;
+        line-height: 1.68;
       }}
       .bible-chapter-title {{
         color: {accent};
         font-size: 1.25em;
         font-weight: 700;
-        margin-top: 1.25rem;
-        margin-bottom: 0.5rem;
+        margin-top: 1.35rem;
+        margin-bottom: 0.75rem;
+      }}
+      .bible-chapter-title:first-child {{
+        margin-top: 0;
+      }}
+      .verse-line {{
+        display: flex;
+        align-items: baseline;
+        gap: 0.65rem;
+        margin: 0 0 0.55rem 0;
       }}
       .verse-num {{
         color: {accent};
-        font-size: 0.7em;
+        font-size: 0.78em;
         font-weight: 700;
-        vertical-align: super;
-        margin-right: 0.25rem;
+        min-width: 1.65rem;
+        text-align: right;
+        flex-shrink: 0;
+        opacity: 0.85;
         user-select: none;
+      }}
+      .verse-text {{
+        flex: 1;
       }}
       .books-grid {{
         display: grid;
