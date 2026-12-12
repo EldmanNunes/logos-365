@@ -35,7 +35,7 @@ logger = logging.getLogger("logos365.notifier")
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PLANS_DIR = REPO_ROOT / "assets" / "plans"
 BIBLE_DB_PATH = REPO_ROOT / "assets" / "bible_blivre.db"
-DEFAULT_APP_URL = "https://logos-365.streamlit.app"
+DEFAULT_APP_URL = "https://logos365.streamlit.app"
 DEFAULT_TIMEZONE = "America/Sao_Paulo"
 
 
